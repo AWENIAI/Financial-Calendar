@@ -11053,7 +11053,7 @@
     ],
     "cffexPositionAnalysis": {
       "tradeDate": "2026-12-01",
-      "fetchedAt": "2026-12-01 18:00:04 北京时间",
+      "fetchedAt": "2026-12-02 15:29:47 北京时间",
       "methodology": "中信期货净变化 = 中信期货持买单量增减合计 - 中信期货持卖单量增减合计；前20机构净持仓 = 前20持买单量合计 - 前20持卖单量合计。四个品种均汇总所有合约。",
       "sourceFiles": [
         {
@@ -11166,6 +11166,33 @@
             "directionEmoji": "🟢"
           }
         ]
+      },
+      "followupReview": {
+        "tradeDate": "2026-12-01",
+        "reviewDate": "2026-12-02",
+        "createdAt": "2026-12-02 15:29:49 北京时间",
+        "sourceName": "Yahoo Finance + 中国金融期货交易所",
+        "sourceUrl": "https://query1.finance.yahoo.com/",
+        "forecastDirection": "偏跌",
+        "forecastScore": 40,
+        "forecastConfidence": "低",
+        "actualDirection": "跌",
+        "accuracy": "准确",
+        "accuracySummary": "预测准确度：准确，实际下一交易日为跌。",
+        "previousMarketDetail": null,
+        "reviewMarketDetail": {
+          "label": "沪深300",
+          "symbol": "000300.SS",
+          "date": "2026-12-02",
+          "close": 4076.092041015625,
+          "open": 4080.881103515625,
+          "high": 4093.55029296875,
+          "low": 4053.8701171875,
+          "volume": 1140473416
+        },
+        "closeChange": -4.7890625,
+        "closeChangeText": "-4.79",
+        "validationConclusion": "以2026-12-01中金所席位信号预测下一交易日2026-12-02沪深300日内收盘涨跌，预测为偏跌，实际为跌，结果准确。"
       }
     }
   }
