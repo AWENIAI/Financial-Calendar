@@ -195,6 +195,24 @@ npm run generate
 
 ## 更新日志
 
+### 2026-12-02 15:30 自动更新记录
+
+- 触发来源：schedule
+- Action 记录：https://github.com/AWENIAI/Financial-Calendar/actions/runs/46833070578
+- 订阅文件：`public/calendar/GLOBAL_KEY.ics`
+- 当前事件数：325
+- 文件变化统计：3 files changed, 41 insertions(+), 14 deletions(-)
+- 变化文件：
+  - 修改：`data/cffex-position-watch.json`
+  - 修改：`data/us-megacap-earnings.json`
+  - 修改：`public/calendar/GLOBAL_KEY.ics`
+- 最近未来事件：
+  - 2026-12-02 21:15：🟠 [美股] ADP 小非农：2026年11月私营就业报告
+  - 2026-12-03 21:30：🟠 [美股] 初请失业金人数：2026-12-03 当周
+  - 2026-12-03 23:00：🟠 [美股] ISM 服务业 PMI：2026年11月
+  - 2026-12-04 08:00：🔴 [美股] 非农就业：2026年11月 Employment Situation
+  - 2026-12-10 08:00：🔴 [美股] FOMC 利率决议：12月会议声明与发布会
+
 ### 2026-12-01 07:04 自动更新记录
 
 - 触发来源：schedule
