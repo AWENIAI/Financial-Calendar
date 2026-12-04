@@ -195,6 +195,23 @@ npm run generate
 
 ## 更新日志
 
+### 2026-12-04 21:20 自动更新记录
+
+- 触发来源：schedule
+- Action 记录：https://github.com/AWENIAI/Financial-Calendar/actions/runs/47342678381
+- 订阅文件：`public/calendar/GLOBAL_KEY.ics`
+- 当前事件数：328
+- 文件变化统计：2 files changed, 4 insertions(+), 4 deletions(-)
+- 变化文件：
+  - 修改：`data/us-megacap-earnings.json`
+  - 修改：`public/calendar/GLOBAL_KEY.ics`
+- 最近未来事件：
+  - 2026-12-10 08:00：🔴 [美股] FOMC 利率决议：12月会议声明与发布会
+  - 2026-12-10 08:00：📊 [美股] 博通（Broadcom，AVGO）财报发布：2026年10月
+  - 2026-12-10 08:00：🔴 [美股] CPI 发布：2026年11月美国通胀数据
+  - 2026-12-10 21:30：🟠 [美股] 初请失业金人数：2026-12-10 当周
+  - 2026-12-11 08:00：📊 [美股] 好市多（Costco，COST）财报发布：2026年11月
+
 ### 2026-12-03 20:14 自动更新记录
 
 - 触发来源：schedule
