@@ -2134,8 +2134,8 @@
       "是否需要提前降低仓位",
       "是否关注财报后指引"
     ],
-    "recordStatus": "待补充：阶段B财报正文与复盘分析",
-    "analysisLocked": false,
+    "recordStatus": "已归档：阶段B分析已生成",
+    "analysisLocked": true,
     "lastFetchedAt": "2026-08-01 07:58:07 北京时间",
     "stageBFetchStatus": "未找到可验证的官方财报正文；已搜索 6 个候选页面",
     "stageBFetchCheckedAt": "2026-12-05 15:16:38 北京时间",
