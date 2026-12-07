@@ -1,6 +1,6 @@
 {
   "name": "financial-calendar",
-  "version": "0.1.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -10,6 +10,10 @@
     "update-earnings": "node scripts/risk-calendar/update-us-megacap-earnings.mjs",
     "update-released-earnings-analysis": "node scripts/risk-calendar/update-released-earnings-analysis.mjs",
     "generate": "node scripts/risk-calendar/generate-risk-calendar.mjs",
+    "digest:weekly": "node scripts/risk-calendar/send-risk-digest.mjs --mode=weekly",
+    "digest:daily": "node scripts/risk-calendar/send-risk-digest.mjs --mode=daily",
+    "digest:weekly:dry-run": "node scripts/risk-calendar/send-risk-digest.mjs --mode=weekly --dry-run",
+    "digest:daily:dry-run": "node scripts/risk-calendar/send-risk-digest.mjs --mode=daily --dry-run",
     "log-update": "node scripts/risk-calendar/update-readme-changelog.mjs"
   },
   "engines": {
