@@ -1,0 +1,2082 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AWEN Financial Calendar//阿文风险提醒日历//ZH-CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:阿文极简红级风险日历
+X-WR-CALDESC:仅保留红级极高风险事件与超级波动日共振预警的低噪音订阅
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VTIMEZONE
+TZID:Asia/Shanghai
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:risk-US-2026-01-09-32166bfb75@financial-calendar
+DTSTAMP:20260109T000000Z
+LAST-MODIFIED:20260109T000000Z
+DTSTART;TZID=Asia/Shanghai:20260109T213000
+DTEND;TZID=Asia/Shanghai:20260109T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2025年12月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2025年12月 Employment Situation\n事件时间：2026-01-09 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2025年12月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2025年12月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-01-13-bca5ed9c2e@financial-calendar
+DTSTAMP:20260113T000000Z
+LAST-MODIFIED:20260113T000000Z
+DTSTART;TZID=Asia/Shanghai:20260113T213000
+DTEND;TZID=Asia/Shanghai:20260113T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2025年12月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2025年12月美国通胀数据\n事件时间：2026-01-13 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2025年12月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2025年12月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-01-29-6204be0fc8@financial-calendar
+DTSTAMP:20260129T000000Z
+LAST-MODIFIED:20260129T000000Z
+DTSTART;TZID=Asia/Shanghai:20260129T030000
+DTEND;TZID=Asia/Shanghai:20260129T040000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：1月会议声明与发布会
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：1月会议声明与发布会\n事件时间：2026-01-29 03:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：1月会议声明与发布会
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：1月会议声明与发布会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-02-11-19e66e974b@financial-calendar
+DTSTAMP:20260211T000000Z
+LAST-MODIFIED:20260211T000000Z
+DTSTART;TZID=Asia/Shanghai:20260211T213000
+DTEND;TZID=Asia/Shanghai:20260211T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2026年1月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2026年1月 Employment Situation\n事件时间：2026-02-11 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2026年1月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2026年1月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-02-13-efc30a1de2@financial-calendar
+DTSTAMP:20260213T000000Z
+LAST-MODIFIED:20260213T000000Z
+DTSTART;TZID=Asia/Shanghai:20260213T213000
+DTEND;TZID=Asia/Shanghai:20260213T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2026年1月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2026年1月美国通胀数据\n事件时间：2026-02-13 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2026年1月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2026年1月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-03-06-e4eeef0a33@financial-calendar
+DTSTAMP:20260306T000000Z
+LAST-MODIFIED:20260306T000000Z
+DTSTART;TZID=Asia/Shanghai:20260306T213000
+DTEND;TZID=Asia/Shanghai:20260306T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2026年2月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2026年2月 Employment Situation\n事件时间：2026-03-06 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2026年2月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2026年2月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-03-11-b5d362bcbe@financial-calendar
+DTSTAMP:20260311T000000Z
+LAST-MODIFIED:20260311T000000Z
+DTSTART;TZID=Asia/Shanghai:20260311T203000
+DTEND;TZID=Asia/Shanghai:20260311T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2026年2月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2026年2月美国通胀数据\n事件时间：2026-03-11 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2026年2月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2026年2月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-03-19-ebdab96de6@financial-calendar
+DTSTAMP:20260319T000000Z
+LAST-MODIFIED:20260319T000000Z
+DTSTART;TZID=Asia/Shanghai:20260319T020000
+DTEND;TZID=Asia/Shanghai:20260319T030000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：3月会议声明与发布会
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：3月会议声明与发布会\n事件时间：2026-03-19 02:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：3月会议声明与发布会
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：3月会议声明与发布会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-04-03-402b037b05@financial-calendar
+DTSTAMP:20260403T000000Z
+LAST-MODIFIED:20260403T000000Z
+DTSTART;TZID=Asia/Shanghai:20260403T203000
+DTEND;TZID=Asia/Shanghai:20260403T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2026年3月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2026年3月 Employment Situation\n事件时间：2026-04-03 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2026年3月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2026年3月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-04-10-9192a348e3@financial-calendar
+DTSTAMP:20260410T000000Z
+LAST-MODIFIED:20260410T000000Z
+DTSTART;TZID=Asia/Shanghai:20260410T203000
+DTEND;TZID=Asia/Shanghai:20260410T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2026年3月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2026年3月美国通胀数据\n事件时间：2026-04-10 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2026年3月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2026年3月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-04-30-1c45bfe8a0@financial-calendar
+DTSTAMP:20260430T000000Z
+LAST-MODIFIED:20260430T000000Z
+DTSTART;TZID=Asia/Shanghai:20260430T020000
+DTEND;TZID=Asia/Shanghai:20260430T030000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：4月会议声明与发布会
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：4月会议声明与发布会\n事件时间：2026-04-30 02:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：4月会议声明与发布会
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：4月会议声明与发布会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-05-08-995a1edaba@financial-calendar
+DTSTAMP:20260508T000000Z
+LAST-MODIFIED:20260508T000000Z
+DTSTART;TZID=Asia/Shanghai:20260508T203000
+DTEND;TZID=Asia/Shanghai:20260508T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2026年4月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2026年4月 Employment Situation\n事件时间：2026-05-08 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2026年4月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2026年4月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-05-12-e07517077e@financial-calendar
+DTSTAMP:20260512T000000Z
+LAST-MODIFIED:20260512T000000Z
+DTSTART;TZID=Asia/Shanghai:20260512T203000
+DTEND;TZID=Asia/Shanghai:20260512T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2026年4月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2026年4月美国通胀数据\n事件时间：2026-05-12 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2026年4月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2026年4月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-06-05-1e6ca0b192@financial-calendar
+DTSTAMP:20260605T000000Z
+LAST-MODIFIED:20260605T000000Z
+DTSTART;TZID=Asia/Shanghai:20260605T203000
+DTEND;TZID=Asia/Shanghai:20260605T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2026年5月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2026年5月 Employment Situation\n事件时间：2026-06-05 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2026年5月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2026年5月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-06-10-2c948b60d5@financial-calendar
+DTSTAMP:20260610T000000Z
+LAST-MODIFIED:20260610T000000Z
+DTSTART;TZID=Asia/Shanghai:20260610T203000
+DTEND;TZID=Asia/Shanghai:20260610T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2026年5月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2026年5月美国通胀数据\n事件时间：2026-06-10 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2026年5月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2026年5月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-06-18-ceac1cca8b@financial-calendar
+DTSTAMP:20260618T000000Z
+LAST-MODIFIED:20260618T000000Z
+DTSTART;TZID=Asia/Shanghai:20260618T020000
+DTEND;TZID=Asia/Shanghai:20260618T030000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：6月会议声明与发布会
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：6月会议声明与发布会\n事件时间：2026-06-18 02:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：6月会议声明与发布会
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：6月会议声明与发布会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-07-02-461dbad707@financial-calendar
+DTSTAMP:20260702T000000Z
+LAST-MODIFIED:20260702T000000Z
+DTSTART;TZID=Asia/Shanghai:20260702T203000
+DTEND;TZID=Asia/Shanghai:20260702T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2026年6月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2026年6月 Employment Situation\n事件时间：2026-07-02 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2026年6月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2026年6月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-07-14-4237c9b93e@financial-calendar
+DTSTAMP:20260714T000000Z
+LAST-MODIFIED:20260714T000000Z
+DTSTART;TZID=Asia/Shanghai:20260714T203000
+DTEND;TZID=Asia/Shanghai:20260714T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2026年6月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2026年6月美国通胀数据\n事件时间：2026-07-14 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2026年6月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2026年6月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-07-30-43538b0112@financial-calendar
+DTSTAMP:20260730T000000Z
+LAST-MODIFIED:20260730T000000Z
+DTSTART;TZID=Asia/Shanghai:20260730T020000
+DTEND;TZID=Asia/Shanghai:20260730T030000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：7月会议声明与发布会
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：7月会议声明与发布会\n事件时间：2026-07-30 02:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：7月会议声明与发布会
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：7月会议声明与发布会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-08-07-4f8e44f730@financial-calendar
+DTSTAMP:20260807T000000Z
+LAST-MODIFIED:20260807T000000Z
+DTSTART;TZID=Asia/Shanghai:20260807T203000
+DTEND;TZID=Asia/Shanghai:20260807T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2026年7月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2026年7月 Employment Situation\n事件时间：2026-08-07 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2026年7月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2026年7月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-08-12-71285e864f@financial-calendar
+DTSTAMP:20260812T000000Z
+LAST-MODIFIED:20260812T000000Z
+DTSTART;TZID=Asia/Shanghai:20260812T203000
+DTEND;TZID=Asia/Shanghai:20260812T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2026年7月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2026年7月美国通胀数据\n事件时间：2026-08-12 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2026年7月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2026年7月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-09-04-ffdd9e2cfa@financial-calendar
+DTSTAMP:20260904T000000Z
+LAST-MODIFIED:20260904T000000Z
+DTSTART;TZID=Asia/Shanghai:20260904T203000
+DTEND;TZID=Asia/Shanghai:20260904T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2026年8月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2026年8月 Employment Situation\n事件时间：2026-09-04 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2026年8月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2026年8月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-09-11-71d39ce2db@financial-calendar
+DTSTAMP:20260911T000000Z
+LAST-MODIFIED:20260911T000000Z
+DTSTART;TZID=Asia/Shanghai:20260911T203000
+DTEND;TZID=Asia/Shanghai:20260911T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2026年8月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2026年8月美国通胀数据\n事件时间：2026-09-11 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2026年8月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2026年8月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-09-17-d7953d0937@financial-calendar
+DTSTAMP:20260917T000000Z
+LAST-MODIFIED:20260917T000000Z
+DTSTART;TZID=Asia/Shanghai:20260917T020000
+DTEND;TZID=Asia/Shanghai:20260917T030000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：9月会议声明与发布会
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：9月会议声明与发布会\n事件时间：2026-09-17 02:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：9月会议声明与发布会
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：9月会议声明与发布会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-09-25-488d62ce2e@financial-calendar
+DTSTAMP:20260925T000000Z
+LAST-MODIFIED:20260925T000000Z
+DTSTART;TZID=Asia/Shanghai:20260925T203000
+DTEND;TZID=Asia/Shanghai:20260925T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2026年8月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2026年8月个人消费支出物价\n事件时间：2026-09-25 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：规则推算\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2026年8月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2026年8月个人消费支出物价
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-10-02-4760ffca92@financial-calendar
+DTSTAMP:20261002T000000Z
+LAST-MODIFIED:20261002T000000Z
+DTSTART;TZID=Asia/Shanghai:20261002T203000
+DTEND;TZID=Asia/Shanghai:20261002T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2026年9月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2026年9月 Employment Situation\n事件时间：2026-10-02 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2026年9月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2026年9月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-10-14-4545e278cc@financial-calendar
+DTSTAMP:20261014T000000Z
+LAST-MODIFIED:20261014T000000Z
+DTSTART;TZID=Asia/Shanghai:20261014T203000
+DTEND;TZID=Asia/Shanghai:20261014T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2026年9月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2026年9月美国通胀数据\n事件时间：2026-10-14 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2026年9月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2026年9月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-10-29-6f6895e6ac@financial-calendar
+DTSTAMP:20261029T000000Z
+LAST-MODIFIED:20261029T000000Z
+DTSTART;TZID=Asia/Shanghai:20261029T020000
+DTEND;TZID=Asia/Shanghai:20261029T030000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：10月会议声明与发布会
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：10月会议声明与发布会\n事件时间：2026-10-29 02:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：10月会议声明与发布会
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：10月会议声明与发布会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-10-30-2d46f8e308@financial-calendar
+DTSTAMP:20261030T000000Z
+LAST-MODIFIED:20261030T000000Z
+DTSTART;TZID=Asia/Shanghai:20261030T203000
+DTEND;TZID=Asia/Shanghai:20261030T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2026年9月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2026年9月个人消费支出物价\n事件时间：2026-10-30 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：规则推算\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2026年9月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2026年9月个人消费支出物价
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-11-06-3bdf98f249@financial-calendar
+DTSTAMP:20261106T000000Z
+LAST-MODIFIED:20261106T000000Z
+DTSTART;TZID=Asia/Shanghai:20261106T213000
+DTEND;TZID=Asia/Shanghai:20261106T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2026年10月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2026年10月 Employment Situation\n事件时间：2026-11-06 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2026年10月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2026年10月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-11-10-f994d7187b@financial-calendar
+DTSTAMP:20261110T000000Z
+LAST-MODIFIED:20261110T000000Z
+DTSTART;TZID=Asia/Shanghai:20261110T213000
+DTEND;TZID=Asia/Shanghai:20261110T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2026年10月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2026年10月美国通胀数据\n事件时间：2026-11-10 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2026年10月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2026年10月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-11-25-d8c72d2963@financial-calendar
+DTSTAMP:20261125T000000Z
+LAST-MODIFIED:20261125T000000Z
+DTSTART;TZID=Asia/Shanghai:20261125T213000
+DTEND;TZID=Asia/Shanghai:20261125T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2026年10月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2026年10月个人消费支出物价\n事件时间：2026-11-25 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：规则推算\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2026年10月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2026年10月个人消费支出物价
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-12-04-4d19bad416@financial-calendar
+DTSTAMP:20261204T000000Z
+LAST-MODIFIED:20261204T000000Z
+DTSTART;TZID=Asia/Shanghai:20261204T213000
+DTEND;TZID=Asia/Shanghai:20261204T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2026年11月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2026年11月 Employment Situation\n事件时间：2026-12-04 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2026年11月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2026年11月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-supervol-2026-12-10-9d7d08427a@financial-calendar
+DTSTAMP:20261209T000000Z
+LAST-MODIFIED:20261209T000000Z
+DTSTART;TZID=Asia/Shanghai:20261209T200000
+DTEND;TZID=Asia/Shanghai:20261209T203000
+LOCATION:全球
+SUMMARY:🚨 [共振预警] 超级波动日：FOMC 利率决议 + CPI 发布
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🚨 [共振预警] 超级波动日：FOMC 利率决议 + CPI 发布\n预警时间：2026-12-09 20:00 北京时间\n共振目标日期：2026-12-10\n风险等级：极高\n市场：全球/跨市场\n事件类型：超级波动日共振预警\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n\n🗓️ 当日红级共振事件时间轴（北京时间）：\n- ⏰ 03:00 北京时间｜[美股] FOMC 利率决议：12月会议声明与发布会\n- ⏰ 21:30 北京时间｜[美股] CPI 发布：2026年11月美国通胀数据\n\n⚠️ 共振风险原因：\n- 同一北京时间交易日（2026-12-10）集中触发 2 项红级核心事件，叠加效应显著高于单一事件。\n- 2026-12-10 同日叠加 2 个红级极高风险事件（FOMC 利率决议 + CPI 发布），跨资产流动性与波动率极易共振放大。\n- 🧭 历史反应：多个红级宏观/政策事件同日落盘时，市场常出现多段反转、假突破和跨资产相关性骤升，常规止损容易被连续扫出。\n\n🛡️ 强制风控操作建议：\n- 在首场红级事件爆发前主动降杠杆、清理短线战术仓，避免在共振窗口内裸奔追单；若必须保留底仓，提前核查跨资产对冲与保证金冗余。\n\n✅ 强制风控检查清单：\n- 🔎 是否已主动降低总杠杆与高贝塔敞口\n- 🔎 是否已清理短线战术仓位并保留核心底仓\n- 🔎 是否避免在共振窗口前后追单或抄底\n- 🔎 是否已检查股/债/汇/黄金跨资产相关性与保证金安全垫
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🚨 [共振预警] 超级波动日：FOMC 利率决议 + CPI 发布
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🚨 [共振预警] 超级波动日：FOMC 利率决议 + CPI 发布
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-12-10-a10a97393c@financial-calendar
+DTSTAMP:20261210T000000Z
+LAST-MODIFIED:20261210T000000Z
+DTSTART;TZID=Asia/Shanghai:20261210T030000
+DTEND;TZID=Asia/Shanghai:20261210T040000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：12月会议声明与发布会
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：12月会议声明与发布会\n事件时间：2026-12-10 03:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：12月会议声明与发布会
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：12月会议声明与发布会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-12-10-5aaad6d3eb@financial-calendar
+DTSTAMP:20261210T000000Z
+LAST-MODIFIED:20261210T000000Z
+DTSTART;TZID=Asia/Shanghai:20261210T213000
+DTEND;TZID=Asia/Shanghai:20261210T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2026年11月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2026年11月美国通胀数据\n事件时间：2026-12-10 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2026年11月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2026年11月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2026-12-23-f3e49aba80@financial-calendar
+DTSTAMP:20261223T000000Z
+LAST-MODIFIED:20261223T000000Z
+DTSTART;TZID=Asia/Shanghai:20261223T213000
+DTEND;TZID=Asia/Shanghai:20261223T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2026年11月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2026年11月个人消费支出物价\n事件时间：2026-12-23 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：预估\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2026年11月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2026年11月个人消费支出物价
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-01-08-8a1367063a@financial-calendar
+DTSTAMP:20270108T000000Z
+LAST-MODIFIED:20270108T000000Z
+DTSTART;TZID=Asia/Shanghai:20270108T213000
+DTEND;TZID=Asia/Shanghai:20270108T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2026年12月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2026年12月 Employment Situation\n事件时间：2027-01-08 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2026年12月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2026年12月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-01-13-0d587f5ce6@financial-calendar
+DTSTAMP:20270113T000000Z
+LAST-MODIFIED:20270113T000000Z
+DTSTART;TZID=Asia/Shanghai:20270113T213000
+DTEND;TZID=Asia/Shanghai:20270113T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2026年12月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2026年12月美国通胀数据\n事件时间：2027-01-13 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2026年12月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2026年12月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-supervol-2027-01-28-e4c189d2fa@financial-calendar
+DTSTAMP:20270127T000000Z
+LAST-MODIFIED:20270127T000000Z
+DTSTART;TZID=Asia/Shanghai:20270127T200000
+DTEND;TZID=Asia/Shanghai:20270127T203000
+LOCATION:全球
+SUMMARY:🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布\n预警时间：2027-01-27 20:00 北京时间\n共振目标日期：2027-01-28\n风险等级：极高\n市场：全球/跨市场\n事件类型：超级波动日共振预警\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n\n🗓️ 当日红级共振事件时间轴（北京时间）：\n- ⏰ 03:00 北京时间｜[美股] FOMC 利率决议：1月会议声明与发布会\n- ⏰ 21:30 北京时间｜[美股] PCE 发布：2026年12月个人消费支出物价\n\n⚠️ 共振风险原因：\n- 同一北京时间交易日（2027-01-28）集中触发 2 项红级核心事件，叠加效应显著高于单一事件。\n- 2027-01-28 同日叠加 2 个红级极高风险事件（FOMC 利率决议 + PCE 发布），跨资产流动性与波动率极易共振放大。\n- 🧭 历史反应：多个红级宏观/政策事件同日落盘时，市场常出现多段反转、假突破和跨资产相关性骤升，常规止损容易被连续扫出。\n\n🛡️ 强制风控操作建议：\n- 在首场红级事件爆发前主动降杠杆、清理短线战术仓，避免在共振窗口内裸奔追单；若必须保留底仓，提前核查跨资产对冲与保证金冗余。\n\n✅ 强制风控检查清单：\n- 🔎 是否已主动降低总杠杆与高贝塔敞口\n- 🔎 是否已清理短线战术仓位并保留核心底仓\n- 🔎 是否避免在共振窗口前后追单或抄底\n- 🔎 是否已检查股/债/汇/黄金跨资产相关性与保证金安全垫
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-01-28-ed959ca776@financial-calendar
+DTSTAMP:20270128T000000Z
+LAST-MODIFIED:20270128T000000Z
+DTSTART;TZID=Asia/Shanghai:20270128T030000
+DTEND;TZID=Asia/Shanghai:20270128T040000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：1月会议声明与发布会
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：1月会议声明与发布会\n事件时间：2027-01-28 03:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n- 📝 补充说明：美东 2027-01-26 至 01-27 会议，冬令时次日北京时间 03:00 发布\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：1月会议声明与发布会
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：1月会议声明与发布会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-01-28-d14d8e5916@financial-calendar
+DTSTAMP:20270128T000000Z
+LAST-MODIFIED:20270128T000000Z
+DTSTART;TZID=Asia/Shanghai:20270128T213000
+DTEND;TZID=Asia/Shanghai:20270128T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2026年12月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2026年12月个人消费支出物价\n事件时间：2027-01-28 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n- 📝 补充说明：当日与 1 月 FOMC 利率决议共振\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2026年12月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2026年12月个人消费支出物价
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-02-05-fe2a369c9c@financial-calendar
+DTSTAMP:20270205T000000Z
+LAST-MODIFIED:20270205T000000Z
+DTSTART;TZID=Asia/Shanghai:20270205T213000
+DTEND;TZID=Asia/Shanghai:20270205T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2027年1月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2027年1月 Employment Situation\n事件时间：2027-02-05 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2027年1月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2027年1月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-02-10-57b3be077c@financial-calendar
+DTSTAMP:20270210T000000Z
+LAST-MODIFIED:20270210T000000Z
+DTSTART;TZID=Asia/Shanghai:20270210T213000
+DTEND;TZID=Asia/Shanghai:20270210T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2027年1月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2027年1月美国通胀数据\n事件时间：2027-02-10 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2027年1月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2027年1月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-02-25-df41a988cc@financial-calendar
+DTSTAMP:20270225T000000Z
+LAST-MODIFIED:20270225T000000Z
+DTSTART;TZID=Asia/Shanghai:20270225T213000
+DTEND;TZID=Asia/Shanghai:20270225T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2027年1月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2027年1月个人消费支出物价\n事件时间：2027-02-25 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2027年1月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2027年1月个人消费支出物价
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-03-05-ee5852cfee@financial-calendar
+DTSTAMP:20270305T000000Z
+LAST-MODIFIED:20270305T000000Z
+DTSTART;TZID=Asia/Shanghai:20270305T213000
+DTEND;TZID=Asia/Shanghai:20270305T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2027年2月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2027年2月 Employment Situation\n事件时间：2027-03-05 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2027年2月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2027年2月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-03-10-c93ed7ebed@financial-calendar
+DTSTAMP:20270310T000000Z
+LAST-MODIFIED:20270310T000000Z
+DTSTART;TZID=Asia/Shanghai:20270310T213000
+DTEND;TZID=Asia/Shanghai:20270310T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2027年2月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2027年2月美国通胀数据\n事件时间：2027-03-10 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n- 📝 补充说明：位于 2027-03-14 夏令时切换前，仍按冬令时 21:30 发布\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2027年2月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2027年2月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-03-18-04986dde6f@financial-calendar
+DTSTAMP:20270318T000000Z
+LAST-MODIFIED:20270318T000000Z
+DTSTART;TZID=Asia/Shanghai:20270318T020000
+DTEND;TZID=Asia/Shanghai:20270318T030000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：3月会议声明与发布会
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：3月会议声明与发布会\n事件时间：2027-03-18 02:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n- 📝 补充说明：美东 2027-03-16 至 03-17 会议，夏令时次日北京时间 02:00 发布\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：3月会议声明与发布会
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：3月会议声明与发布会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-03-31-34c4b4316d@financial-calendar
+DTSTAMP:20270331T000000Z
+LAST-MODIFIED:20270331T000000Z
+DTSTART;TZID=Asia/Shanghai:20270331T203000
+DTEND;TZID=Asia/Shanghai:20270331T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2027年2月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2027年2月个人消费支出物价\n事件时间：2027-03-31 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2027年2月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2027年2月个人消费支出物价
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-04-02-2351e9b2ea@financial-calendar
+DTSTAMP:20270402T000000Z
+LAST-MODIFIED:20270402T000000Z
+DTSTART;TZID=Asia/Shanghai:20270402T203000
+DTEND;TZID=Asia/Shanghai:20270402T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2027年3月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2027年3月 Employment Situation\n事件时间：2027-04-02 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2027年3月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2027年3月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-04-13-1e18862da4@financial-calendar
+DTSTAMP:20270413T000000Z
+LAST-MODIFIED:20270413T000000Z
+DTSTART;TZID=Asia/Shanghai:20270413T203000
+DTEND;TZID=Asia/Shanghai:20270413T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2027年3月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2027年3月美国通胀数据\n事件时间：2027-04-13 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2027年3月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2027年3月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-supervol-2027-04-29-dbbed3ff02@financial-calendar
+DTSTAMP:20270428T000000Z
+LAST-MODIFIED:20270428T000000Z
+DTSTART;TZID=Asia/Shanghai:20270428T200000
+DTEND;TZID=Asia/Shanghai:20270428T203000
+LOCATION:全球
+SUMMARY:🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布\n预警时间：2027-04-28 20:00 北京时间\n共振目标日期：2027-04-29\n风险等级：极高\n市场：全球/跨市场\n事件类型：超级波动日共振预警\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n\n🗓️ 当日红级共振事件时间轴（北京时间）：\n- ⏰ 02:00 北京时间｜[美股] FOMC 利率决议：4月会议声明与发布会\n- ⏰ 20:30 北京时间｜[美股] PCE 发布：2027年3月个人消费支出物价\n\n⚠️ 共振风险原因：\n- 同一北京时间交易日（2027-04-29）集中触发 2 项红级核心事件，叠加效应显著高于单一事件。\n- 2027-04-29 同日叠加 2 个红级极高风险事件（FOMC 利率决议 + PCE 发布），跨资产流动性与波动率极易共振放大。\n- 🧭 历史反应：多个红级宏观/政策事件同日落盘时，市场常出现多段反转、假突破和跨资产相关性骤升，常规止损容易被连续扫出。\n\n🛡️ 强制风控操作建议：\n- 在首场红级事件爆发前主动降杠杆、清理短线战术仓，避免在共振窗口内裸奔追单；若必须保留底仓，提前核查跨资产对冲与保证金冗余。\n\n✅ 强制风控检查清单：\n- 🔎 是否已主动降低总杠杆与高贝塔敞口\n- 🔎 是否已清理短线战术仓位并保留核心底仓\n- 🔎 是否避免在共振窗口前后追单或抄底\n- 🔎 是否已检查股/债/汇/黄金跨资产相关性与保证金安全垫
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-04-29-d096b1bf1d@financial-calendar
+DTSTAMP:20270429T000000Z
+LAST-MODIFIED:20270429T000000Z
+DTSTART;TZID=Asia/Shanghai:20270429T020000
+DTEND;TZID=Asia/Shanghai:20270429T030000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：4月会议声明与发布会
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：4月会议声明与发布会\n事件时间：2027-04-29 02:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n- 📝 补充说明：美东 2027-04-27 至 04-28 会议，当日与美国 3 月 PCE 共振\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：4月会议声明与发布会
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：4月会议声明与发布会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-04-29-ec0989e0fe@financial-calendar
+DTSTAMP:20270429T000000Z
+LAST-MODIFIED:20270429T000000Z
+DTSTART;TZID=Asia/Shanghai:20270429T203000
+DTEND;TZID=Asia/Shanghai:20270429T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2027年3月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2027年3月个人消费支出物价\n事件时间：2027-04-29 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n- 📝 补充说明：当日与 4 月 FOMC 利率决议共振\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2027年3月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2027年3月个人消费支出物价
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-05-07-6d17e6a26c@financial-calendar
+DTSTAMP:20270507T000000Z
+LAST-MODIFIED:20270507T000000Z
+DTSTART;TZID=Asia/Shanghai:20270507T203000
+DTEND;TZID=Asia/Shanghai:20270507T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2027年4月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2027年4月 Employment Situation\n事件时间：2027-05-07 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2027年4月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2027年4月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-05-12-2bd200666d@financial-calendar
+DTSTAMP:20270512T000000Z
+LAST-MODIFIED:20270512T000000Z
+DTSTART;TZID=Asia/Shanghai:20270512T203000
+DTEND;TZID=Asia/Shanghai:20270512T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2027年4月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2027年4月美国通胀数据\n事件时间：2027-05-12 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2027年4月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2027年4月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-05-27-c637c3fdc1@financial-calendar
+DTSTAMP:20270527T000000Z
+LAST-MODIFIED:20270527T000000Z
+DTSTART;TZID=Asia/Shanghai:20270527T203000
+DTEND;TZID=Asia/Shanghai:20270527T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2027年4月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2027年4月个人消费支出物价\n事件时间：2027-05-27 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2027年4月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2027年4月个人消费支出物价
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-06-04-9c5519e7e8@financial-calendar
+DTSTAMP:20270604T000000Z
+LAST-MODIFIED:20270604T000000Z
+DTSTART;TZID=Asia/Shanghai:20270604T203000
+DTEND;TZID=Asia/Shanghai:20270604T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2027年5月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2027年5月 Employment Situation\n事件时间：2027-06-04 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2027年5月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2027年5月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-supervol-2027-06-10-93652999fd@financial-calendar
+DTSTAMP:20270609T000000Z
+LAST-MODIFIED:20270609T000000Z
+DTSTART;TZID=Asia/Shanghai:20270609T200000
+DTEND;TZID=Asia/Shanghai:20270609T203000
+LOCATION:全球
+SUMMARY:🚨 [共振预警] 超级波动日：FOMC 利率决议 + CPI 发布
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🚨 [共振预警] 超级波动日：FOMC 利率决议 + CPI 发布\n预警时间：2027-06-09 20:00 北京时间\n共振目标日期：2027-06-10\n风险等级：极高\n市场：全球/跨市场\n事件类型：超级波动日共振预警\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n\n🗓️ 当日红级共振事件时间轴（北京时间）：\n- ⏰ 02:00 北京时间｜[美股] FOMC 利率决议：6月会议声明与发布会\n- ⏰ 20:30 北京时间｜[美股] CPI 发布：2027年5月美国通胀数据\n\n⚠️ 共振风险原因：\n- 同一北京时间交易日（2027-06-10）集中触发 2 项红级核心事件，叠加效应显著高于单一事件。\n- 2027-06-10 同日叠加 2 个红级极高风险事件（FOMC 利率决议 + CPI 发布），跨资产流动性与波动率极易共振放大。\n- 🧭 历史反应：多个红级宏观/政策事件同日落盘时，市场常出现多段反转、假突破和跨资产相关性骤升，常规止损容易被连续扫出。\n\n🛡️ 强制风控操作建议：\n- 在首场红级事件爆发前主动降杠杆、清理短线战术仓，避免在共振窗口内裸奔追单；若必须保留底仓，提前核查跨资产对冲与保证金冗余。\n\n✅ 强制风控检查清单：\n- 🔎 是否已主动降低总杠杆与高贝塔敞口\n- 🔎 是否已清理短线战术仓位并保留核心底仓\n- 🔎 是否避免在共振窗口前后追单或抄底\n- 🔎 是否已检查股/债/汇/黄金跨资产相关性与保证金安全垫
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🚨 [共振预警] 超级波动日：FOMC 利率决议 + CPI 发布
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🚨 [共振预警] 超级波动日：FOMC 利率决议 + CPI 发布
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-06-10-42eb38d11d@financial-calendar
+DTSTAMP:20270610T000000Z
+LAST-MODIFIED:20270610T000000Z
+DTSTART;TZID=Asia/Shanghai:20270610T020000
+DTEND;TZID=Asia/Shanghai:20270610T030000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：6月会议声明与发布会
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：6月会议声明与发布会\n事件时间：2027-06-10 02:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n- 📝 补充说明：美东 2027-06-08 至 06-09 会议，当日与美国 5 月 CPI 共振\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：6月会议声明与发布会
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：6月会议声明与发布会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-06-10-4f979fcbb4@financial-calendar
+DTSTAMP:20270610T000000Z
+LAST-MODIFIED:20270610T000000Z
+DTSTART;TZID=Asia/Shanghai:20270610T203000
+DTEND;TZID=Asia/Shanghai:20270610T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2027年5月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2027年5月美国通胀数据\n事件时间：2027-06-10 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n- 📝 补充说明：当日与 6 月 FOMC 利率决议共振\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2027年5月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2027年5月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-06-25-cb4f565598@financial-calendar
+DTSTAMP:20270625T000000Z
+LAST-MODIFIED:20270625T000000Z
+DTSTART;TZID=Asia/Shanghai:20270625T203000
+DTEND;TZID=Asia/Shanghai:20270625T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2027年5月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2027年5月个人消费支出物价\n事件时间：2027-06-25 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2027年5月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2027年5月个人消费支出物价
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-07-02-f72e3f9f33@financial-calendar
+DTSTAMP:20270702T000000Z
+LAST-MODIFIED:20270702T000000Z
+DTSTART;TZID=Asia/Shanghai:20270702T203000
+DTEND;TZID=Asia/Shanghai:20270702T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2027年6月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2027年6月 Employment Situation\n事件时间：2027-07-02 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2027年6月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2027年6月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-07-14-db8db6deac@financial-calendar
+DTSTAMP:20270714T000000Z
+LAST-MODIFIED:20270714T000000Z
+DTSTART;TZID=Asia/Shanghai:20270714T203000
+DTEND;TZID=Asia/Shanghai:20270714T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2027年6月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2027年6月美国通胀数据\n事件时间：2027-07-14 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2027年6月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2027年6月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-supervol-2027-07-29-163704400a@financial-calendar
+DTSTAMP:20270728T000000Z
+LAST-MODIFIED:20270728T000000Z
+DTSTART;TZID=Asia/Shanghai:20270728T200000
+DTEND;TZID=Asia/Shanghai:20270728T203000
+LOCATION:全球
+SUMMARY:🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布\n预警时间：2027-07-28 20:00 北京时间\n共振目标日期：2027-07-29\n风险等级：极高\n市场：全球/跨市场\n事件类型：超级波动日共振预警\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n\n🗓️ 当日红级共振事件时间轴（北京时间）：\n- ⏰ 02:00 北京时间｜[美股] FOMC 利率决议：7月会议声明与发布会\n- ⏰ 20:30 北京时间｜[美股] PCE 发布：2027年6月个人消费支出物价\n\n⚠️ 共振风险原因：\n- 同一北京时间交易日（2027-07-29）集中触发 2 项红级核心事件，叠加效应显著高于单一事件。\n- 2027-07-29 同日叠加 2 个红级极高风险事件（FOMC 利率决议 + PCE 发布），跨资产流动性与波动率极易共振放大。\n- 🧭 历史反应：多个红级宏观/政策事件同日落盘时，市场常出现多段反转、假突破和跨资产相关性骤升，常规止损容易被连续扫出。\n\n🛡️ 强制风控操作建议：\n- 在首场红级事件爆发前主动降杠杆、清理短线战术仓，避免在共振窗口内裸奔追单；若必须保留底仓，提前核查跨资产对冲与保证金冗余。\n\n✅ 强制风控检查清单：\n- 🔎 是否已主动降低总杠杆与高贝塔敞口\n- 🔎 是否已清理短线战术仓位并保留核心底仓\n- 🔎 是否避免在共振窗口前后追单或抄底\n- 🔎 是否已检查股/债/汇/黄金跨资产相关性与保证金安全垫
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-07-29-b9152e2967@financial-calendar
+DTSTAMP:20270729T000000Z
+LAST-MODIFIED:20270729T000000Z
+DTSTART;TZID=Asia/Shanghai:20270729T020000
+DTEND;TZID=Asia/Shanghai:20270729T030000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：7月会议声明与发布会
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：7月会议声明与发布会\n事件时间：2027-07-29 02:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n- 📝 补充说明：美东 2027-07-27 至 07-28 会议，当日与美国 6 月 PCE 共振\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：7月会议声明与发布会
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：7月会议声明与发布会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-07-29-caeec1a00c@financial-calendar
+DTSTAMP:20270729T000000Z
+LAST-MODIFIED:20270729T000000Z
+DTSTART;TZID=Asia/Shanghai:20270729T203000
+DTEND;TZID=Asia/Shanghai:20270729T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2027年6月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2027年6月个人消费支出物价\n事件时间：2027-07-29 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n- 📝 补充说明：当日与 7 月 FOMC 利率决议共振\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2027年6月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2027年6月个人消费支出物价
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-08-06-df39e30581@financial-calendar
+DTSTAMP:20270806T000000Z
+LAST-MODIFIED:20270806T000000Z
+DTSTART;TZID=Asia/Shanghai:20270806T203000
+DTEND;TZID=Asia/Shanghai:20270806T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2027年7月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2027年7月 Employment Situation\n事件时间：2027-08-06 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2027年7月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2027年7月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-08-11-ebf1272def@financial-calendar
+DTSTAMP:20270811T000000Z
+LAST-MODIFIED:20270811T000000Z
+DTSTART;TZID=Asia/Shanghai:20270811T203000
+DTEND;TZID=Asia/Shanghai:20270811T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2027年7月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2027年7月美国通胀数据\n事件时间：2027-08-11 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2027年7月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2027年7月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-08-25-2103f979f8@financial-calendar
+DTSTAMP:20270825T000000Z
+LAST-MODIFIED:20270825T000000Z
+DTSTART;TZID=Asia/Shanghai:20270825T203000
+DTEND;TZID=Asia/Shanghai:20270825T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2027年7月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2027年7月个人消费支出物价\n事件时间：2027-08-25 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2027年7月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2027年7月个人消费支出物价
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-09-03-3004ea1b78@financial-calendar
+DTSTAMP:20270903T000000Z
+LAST-MODIFIED:20270903T000000Z
+DTSTART;TZID=Asia/Shanghai:20270903T203000
+DTEND;TZID=Asia/Shanghai:20270903T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2027年8月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2027年8月 Employment Situation\n事件时间：2027-09-03 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2027年8月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2027年8月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-09-14-4d1bad624e@financial-calendar
+DTSTAMP:20270914T000000Z
+LAST-MODIFIED:20270914T000000Z
+DTSTART;TZID=Asia/Shanghai:20270914T203000
+DTEND;TZID=Asia/Shanghai:20270914T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2027年8月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2027年8月美国通胀数据\n事件时间：2027-09-14 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2027年8月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2027年8月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-09-16-3fe25d08ad@financial-calendar
+DTSTAMP:20270916T000000Z
+LAST-MODIFIED:20270916T000000Z
+DTSTART;TZID=Asia/Shanghai:20270916T020000
+DTEND;TZID=Asia/Shanghai:20270916T030000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：9月会议声明与发布会
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：9月会议声明与发布会\n事件时间：2027-09-16 02:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n- 📝 补充说明：美东 2027-09-14 至 09-15 会议，夏令时次日北京时间 02:00 发布\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：9月会议声明与发布会
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：9月会议声明与发布会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-09-30-a5291e402b@financial-calendar
+DTSTAMP:20270930T000000Z
+LAST-MODIFIED:20270930T000000Z
+DTSTART;TZID=Asia/Shanghai:20270930T203000
+DTEND;TZID=Asia/Shanghai:20270930T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2027年8月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2027年8月个人消费支出物价\n事件时间：2027-09-30 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2027年8月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2027年8月个人消费支出物价
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-10-08-7b48f7d40a@financial-calendar
+DTSTAMP:20271008T000000Z
+LAST-MODIFIED:20271008T000000Z
+DTSTART;TZID=Asia/Shanghai:20271008T203000
+DTEND;TZID=Asia/Shanghai:20271008T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2027年9月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2027年9月 Employment Situation\n事件时间：2027-10-08 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2027年9月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2027年9月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-10-14-8a895c59f0@financial-calendar
+DTSTAMP:20271014T000000Z
+LAST-MODIFIED:20271014T000000Z
+DTSTART;TZID=Asia/Shanghai:20271014T203000
+DTEND;TZID=Asia/Shanghai:20271014T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2027年9月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2027年9月美国通胀数据\n事件时间：2027-10-14 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2027年9月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2027年9月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-supervol-2027-10-28-9adeaa0119@financial-calendar
+DTSTAMP:20271027T000000Z
+LAST-MODIFIED:20271027T000000Z
+DTSTART;TZID=Asia/Shanghai:20271027T200000
+DTEND;TZID=Asia/Shanghai:20271027T203000
+LOCATION:全球
+SUMMARY:🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布\n预警时间：2027-10-27 20:00 北京时间\n共振目标日期：2027-10-28\n风险等级：极高\n市场：全球/跨市场\n事件类型：超级波动日共振预警\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n\n🗓️ 当日红级共振事件时间轴（北京时间）：\n- ⏰ 02:00 北京时间｜[美股] FOMC 利率决议：10月货币政策战略会议\n- ⏰ 20:30 北京时间｜[美股] PCE 发布：2027年9月个人消费支出物价\n\n⚠️ 共振风险原因：\n- 同一北京时间交易日（2027-10-28）集中触发 2 项红级核心事件，叠加效应显著高于单一事件。\n- 2027-10-28 同日叠加 2 个红级极高风险事件（FOMC 利率决议 + PCE 发布），跨资产流动性与波动率极易共振放大。\n- 🧭 历史反应：多个红级宏观/政策事件同日落盘时，市场常出现多段反转、假突破和跨资产相关性骤升，常规止损容易被连续扫出。\n\n🛡️ 强制风控操作建议：\n- 在首场红级事件爆发前主动降杠杆、清理短线战术仓，避免在共振窗口内裸奔追单；若必须保留底仓，提前核查跨资产对冲与保证金冗余。\n\n✅ 强制风控检查清单：\n- 🔎 是否已主动降低总杠杆与高贝塔敞口\n- 🔎 是否已清理短线战术仓位并保留核心底仓\n- 🔎 是否避免在共振窗口前后追单或抄底\n- 🔎 是否已检查股/债/汇/黄金跨资产相关性与保证金安全垫
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🚨 [共振预警] 超级波动日：FOMC 利率决议 + PCE 发布
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-10-28-f1f91cff0d@financial-calendar
+DTSTAMP:20271028T000000Z
+LAST-MODIFIED:20271028T000000Z
+DTSTART;TZID=Asia/Shanghai:20271028T020000
+DTEND;TZID=Asia/Shanghai:20271028T030000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：10月货币政策战略会议
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：10月货币政策战略会议\n事件时间：2027-10-28 02:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n- 📝 补充说明：美联储官网标注为 Monetary Policy Strategy Meeting（美东 2027-10-26 至 10-27），当日与美国 9 月 PCE 共振\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：10月货币政策战略会议
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：10月货币政策战略会议
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-10-28-9a91dfd331@financial-calendar
+DTSTAMP:20271028T000000Z
+LAST-MODIFIED:20271028T000000Z
+DTSTART;TZID=Asia/Shanghai:20271028T203000
+DTEND;TZID=Asia/Shanghai:20271028T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2027年9月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2027年9月个人消费支出物价\n事件时间：2027-10-28 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n- 📝 补充说明：当日与 10 月 FOMC 货币政策战略会议共振\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2027年9月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2027年9月个人消费支出物价
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-11-05-c11794f72c@financial-calendar
+DTSTAMP:20271105T000000Z
+LAST-MODIFIED:20271105T000000Z
+DTSTART;TZID=Asia/Shanghai:20271105T203000
+DTEND;TZID=Asia/Shanghai:20271105T210000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2027年10月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2027年10月 Employment Situation\n事件时间：2027-11-05 20:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n- 📝 补充说明：位于 2027-11-07 冬令时切换前，仍按夏令时 20:30 发布\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2027年10月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2027年10月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-11-10-6475462c13@financial-calendar
+DTSTAMP:20271110T000000Z
+LAST-MODIFIED:20271110T000000Z
+DTSTART;TZID=Asia/Shanghai:20271110T213000
+DTEND;TZID=Asia/Shanghai:20271110T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2027年10月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2027年10月美国通胀数据\n事件时间：2027-11-10 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2027年10月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2027年10月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-11-18-a4189de585@financial-calendar
+DTSTAMP:20271118T000000Z
+LAST-MODIFIED:20271118T000000Z
+DTSTART;TZID=Asia/Shanghai:20271118T030000
+DTEND;TZID=Asia/Shanghai:20271118T040000
+LOCATION:美国
+SUMMARY:🔴 [美股] FOMC 利率决议：11月会议声明与发布会
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] FOMC 利率决议：11月会议声明与发布会\n事件时间：2027-11-18 03:00 北京时间\n风险等级：极高\n市场：美股\n事件类型：美联储议息会议\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：Federal Reserve\n来源链接：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场通常会先交易政策路径和措辞变化。若表态偏鹰，长端利率与成长股估值承压；若偏鸽，纳指和高估值板块往往先反应。\n- ⚠️ 风险原因：FOMC 利率决议会直接影响利率预期、美债收益率、美元指数和成长股估值。\n- 📝 补充说明：美东 2027-11-16 至 11-17 会议，冬令时次日北京时间 03:00 发布\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：近几个周期里，FOMC 对指数期货、美元和美债的冲击通常比单一经济数据更持久，会议声明后 15–60 分钟最容易放大波动。\n\n🧭 操作建议：\n- 🛡️ 会前把高杠杆、方向性很强的仓位降到可承受区间；如果必须持仓，优先保留结构性对冲而不是裸多/裸空；发布后等第一次波动方向确认，再决定是否跟进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免声明发布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] FOMC 利率决议：11月会议声明与发布会
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] FOMC 利率决议：11月会议声明与发布会
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-11-24-c9276f6626@financial-calendar
+DTSTAMP:20271124T000000Z
+LAST-MODIFIED:20271124T000000Z
+DTSTART;TZID=Asia/Shanghai:20271124T213000
+DTEND;TZID=Asia/Shanghai:20271124T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2027年10月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2027年10月个人消费支出物价\n事件时间：2027-11-24 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2027年10月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2027年10月个人消费支出物价
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-12-03-715b25039b@financial-calendar
+DTSTAMP:20271203T000000Z
+LAST-MODIFIED:20271203T000000Z
+DTSTART;TZID=Asia/Shanghai:20271203T213000
+DTEND;TZID=Asia/Shanghai:20271203T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] 非农就业：2027年11月 Employment Situation
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] 非农就业：2027年11月 Employment Situation\n事件时间：2027-12-03 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国非农就业数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/empsit.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场关注的不只是就业人数本身，而是失业率、薪资增速和前值修正。只要薪资和失业率组合偏热，利率预期就会迅速重定价。\n- ⚠️ 风险原因：非农就业和失业率会影响美联储政策预期、收益率曲线和风险资产定价。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：非农通常是美股、美元和美债同步剧烈波动的高发时点，前 5 分钟常是假动作，真正方向往往在 10–30 分钟后才显现。\n\n🧭 操作建议：\n- 🛡️ 指数或高贝塔科技股仓位拆成核心和战术两层，战术层在数据前尽量减掉；如果看多但不想赌数据，等第一波冲击后回踩确认再进。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] 非农就业：2027年11月 Employment Situation
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] 非农就业：2027年11月 Employment Situation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-12-10-b63cf40e67@financial-calendar
+DTSTAMP:20271210T000000Z
+LAST-MODIFIED:20271210T000000Z
+DTSTART;TZID=Asia/Shanghai:20271210T213000
+DTEND;TZID=Asia/Shanghai:20271210T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] CPI 发布：2027年11月美国通胀数据
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] CPI 发布：2027年11月美国通胀数据\n事件时间：2027-12-10 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国消费者价格指数\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BLS\n来源链接：https://www.bls.gov/schedule/news_release/cpi.htm\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：CPI 交易的核心不是单月数字，而是核心通胀趋势是否继续黏性化。市场会先交易降息路径，再交易风险资产估值。\n- ⚠️ 风险原因：CPI 会影响利率预期、美债收益率、美元指数和成长股估值。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：CPI 经常触发“先剧烈反向、再延续”的走势，尤其在前期市场已经单边押注降息/不降息时，反应会更极端。\n\n🧭 操作建议：\n- 🛡️ 没有明显优势时，不猜方向，先降低事件前暴露；如果必须参与，提前写好偏热和偏冷两套交易计划。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否有未保护仓位\n- 🔎 是否需要降低杠杆\n- 🔎 是否避免数据公布前追单\n- 🔎 止损是否过近
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] CPI 发布：2027年11月美国通胀数据
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] CPI 发布：2027年11月美国通胀数据
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risk-US-2027-12-22-70482ae75b@financial-calendar
+DTSTAMP:20271222T000000Z
+LAST-MODIFIED:20271222T000000Z
+DTSTART;TZID=Asia/Shanghai:20271222T213000
+DTEND;TZID=Asia/Shanghai:20271222T220000
+LOCATION:美国
+SUMMARY:🔴 [美股] PCE 发布：2027年11月个人消费支出物价
+DESCRIPTION:日历名称：阿文风险提醒日历\n事件标题：🔴 [美股] PCE 发布：2027年11月个人消费支出物价\n事件时间：2027-12-22 21:30 北京时间\n风险等级：极高\n市场：美股\n事件类型：美国 PCE 通胀数据\n影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n时间状态：已确认\n来源：BEA\n来源链接：https://www.bea.gov/news/schedule\n\n📌 当前真实数据与市场含义：\n- 🎯 市场预期：市场最看核心 PCE。高于预期=通胀更黏，降息可能推迟；低于预期=通胀降温，降息预期增强。\n- ⚠️ 风险原因：PCE 是美联储最重视的通胀指标之一，会直接影响降息预期、股市估值、黄金、利率和美元。\n\n🌐 影响范围：\n- 🎯 主要影响资产：SPY、QQQ、ES、NQ、美债、美元指数、黄金\n- 📈 市场层级：美股，并可能通过相关 ETF、指数期货、期权和跨市场情绪外溢。\n- 🧭 历史反应：影响路径：股市——高 PCE 压制成长股和高估值资产，低 PCE 通常利好；黄金——低 PCE 利好，高 PCE 承压；利率——高 PCE 推高收益率，低 PCE 压低收益率；美元——高 PCE 偏强，低 PCE 偏弱。\n\n🧭 操作建议：\n- 🛡️ 先看核心 PCE，再看个人收入和支出。小白理解：它越高，美联储越难降息；它越低，市场越敢买风险资产。\n- ⏳ 事件前先处理仓位和止损，不把方向判断留到波动最大的时段。\n- 📈 事件后等第一轮价格反应、成交量和相关资产联动确认，再决定是否跟进。\n\n✅ 检查清单：\n- 🔎 是否关注核心 PCE\n- 🔎 是否检查美债收益率方向\n- 🔎 是否避免数据前加杠杆
+CATEGORIES:交易风险
+TRANSP:TRANSPARENT
+X-RISK-LEVEL:极高
+X-SOURCE-URL:https://www.bea.gov/news/schedule
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:【会前决策预警｜提前12小时】🔴 [美股] PCE 发布：2027年11月个人消费支出物价
+END:VALARM
+BEGIN:VALARM
+TRIGGER;RELATED=START:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:【临门提醒｜提前30分钟】🔴 [美股] PCE 发布：2027年11月个人消费支出物价
+END:VALARM
+END:VEVENT
+END:VCALENDAR
