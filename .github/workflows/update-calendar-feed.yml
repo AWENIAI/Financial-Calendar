@@ -79,7 +79,15 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A public/calendar data/risk-events.json data/fixed-events-2026.json data/us-megacap-earnings.json data/cffex-position-watch.json README.md README.backup.md package.json package-lock.json scripts/risk-calendar
+          shopt -s nullglob
+          FIXED_FILES=(data/fixed-events-*.json)
+          OPTIONAL_FILES=()
+          for f in README.md README.backup.md CHANGELOG.md package.json package-lock.json; do
+            if [ -e "$f" ]; then
+              OPTIONAL_FILES+=("$f")
+            fi
+          done
+          git add -A public/calendar data/risk-events.json "${FIXED_FILES[@]}" data/us-megacap-earnings.json data/cffex-position-watch.json "${OPTIONAL_FILES[@]}" scripts/risk-calendar
           git commit -m "chore: update risk calendar feed"
           git push
 
