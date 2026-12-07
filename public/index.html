@@ -350,6 +350,7 @@
         align-items: center;
         justify-content: center;
         gap: 7px;
+        min-height: 44px;
         padding: 10px 16px;
         border-radius: var(--radius-sm);
         font-size: 0.9rem;
@@ -389,6 +390,12 @@
         background: var(--accent-green-bg);
         border-color: rgba(110, 231, 183, 0.55);
         color: var(--accent-green);
+      }
+
+      .btn-copy[data-copy-error="true"] {
+        background: var(--accent-red-bg);
+        border-color: rgba(253, 164, 175, 0.55);
+        color: var(--accent-red);
       }
 
       .btn-open {
@@ -725,7 +732,7 @@
           <article class="glass-card guide-card">
             <h3>GitHub Actions 自动更新</h3>
             <ul>
-              <li>每个交易日北京时间 <code>17:20</code> 自动抓取中金所持仓与美股重点财报并重生成双 ICS。</li>
+              <li>每个交易日北京时间 <code>18:00</code> 自动抓取中金所持仓与美股重点财报并重生成双 ICS。</li>
               <li>周一 <code>08:30</code> 与工作日 <code>19:30</code> 支持飞书 / Bark 主动推送预警。</li>
               <li>更新完成后自动部署至 GitHub Pages，订阅链接永久固定。</li>
             </ul>
@@ -771,6 +778,7 @@
           if (btn._resetTimer) {
             clearTimeout(btn._resetTimer);
           }
+          btn.removeAttribute("data-copy-error");
           btn.setAttribute("data-copied", "true");
           if (textEl) {
             textEl.textContent = "已复制订阅链接";
@@ -786,6 +794,28 @@
           }, 2200);
         }
 
+        function markCopyFailed(btn) {
+          var textEl = btn.querySelector(".btn-text");
+          var label = btn.getAttribute("data-label") || "订阅链接";
+          if (btn._resetTimer) {
+            clearTimeout(btn._resetTimer);
+          }
+          btn.removeAttribute("data-copied");
+          btn.setAttribute("data-copy-error", "true");
+          if (textEl) {
+            textEl.textContent = "复制失败，请手动长按链接复制";
+          }
+          if (statusEl) {
+            statusEl.textContent = label + "复制失败，请手动长按链接复制";
+          }
+          btn._resetTimer = setTimeout(function () {
+            btn.removeAttribute("data-copy-error");
+            if (textEl) {
+              textEl.textContent = "一键复制链接";
+            }
+          }, 3200);
+        }
+
         function handleCopy(btn) {
           var url = btn.getAttribute("data-copy-url");
           if (!url) return;
@@ -799,10 +829,14 @@
               .catch(function () {
                 if (fallbackCopy(url)) {
                   markCopied(btn);
+                } else {
+                  markCopyFailed(btn);
                 }
               });
           } else if (fallbackCopy(url)) {
             markCopied(btn);
+          } else {
+            markCopyFailed(btn);
           }
         }
 
