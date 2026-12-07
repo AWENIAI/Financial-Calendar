@@ -4,6 +4,7 @@ import * as calendarEngine from './generate-risk-calendar.mjs';
 const SUBSCRIBE_PAGE_URL = 'https://aweniai.github.io/Financial-Calendar/';
 const BEIJING_OFFSET_MS = 8 * 60 * 60 * 1000;
 const HIGH_SUMMARY_LIMIT = 10;
+const DEFAULT_HTTP_TIMEOUT_MS = 15_000;
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
 const MARKET_TAGS = {
@@ -54,8 +55,20 @@ function parseBeijingIsoToMs(isoString) {
   return Number.isNaN(parsed) ? Number.NaN : parsed;
 }
 
+function isAllDayEvent(event) {
+  const rawStart = String(event?.start ?? '').trim();
+  return Boolean(event?.allDay) || DATE_PATTERN.test(rawStart);
+}
+
 function formatBeijingShortTime(event) {
-  const match = String(event?.start ?? '').match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
+  const rawStart = String(event?.start ?? '').trim();
+  if (isAllDayEvent(event)) {
+    const dateStr = rawStart.slice(0, 10);
+    if (isValidDateString(dateStr)) {
+      return `${dateStr.slice(5)} 全天`;
+    }
+  }
+  const match = rawStart.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
   if (match) {
     return `${match[2]}-${match[3]} ${match[4]}:${match[5]}`;
   }
@@ -192,7 +205,10 @@ export function buildDigest(events = [], options = {}) {
   const weekEndExclusiveDate = addDaysBeijing(baseDate, 7);
   const weekEndInclusiveDate = addDaysBeijing(baseDate, 6);
 
-  const windowStartIso = `${baseDate}T00:00:00+08:00`;
+  const windowStartIso =
+    mode === 'weekly'
+      ? `${baseDate}T00:00:00+08:00`
+      : `${baseDate}T06:00:00+08:00`;
   const windowEndIso =
     mode === 'weekly'
       ? `${weekEndExclusiveDate}T00:00:00+08:00`
@@ -202,13 +218,31 @@ export function buildDigest(events = [], options = {}) {
   const windowEndMs = Date.parse(windowEndIso);
 
   const inWindow = (event) => {
+    if (isAllDayEvent(event)) {
+      const eventDate = String(event?.start ?? '').trim().slice(0, 10);
+      if (!isValidDateString(eventDate)) return false;
+      if (mode === 'weekly') {
+        return eventDate >= baseDate && eventDate < weekEndExclusiveDate;
+      }
+      return eventDate === baseDate;
+    }
     const startMs = parseBeijingIsoToMs(event?.start);
     if (Number.isNaN(startMs)) return false;
     if (mode === 'weekly') {
       return startMs >= windowStartMs && startMs < windowEndMs;
     }
-    return startMs >= windowStartMs && startMs <= windowEndMs;
+    return startMs > windowStartMs && startMs <= windowEndMs;
   };
+
+  const criticalDatesInWindow = new Set();
+  for (const event of events) {
+    if (!event || event.isSuperVolatility || event.level !== 'critical') continue;
+    if (!inWindow(event)) continue;
+    const eventDate = String(event.start || '').trim().slice(0, 10);
+    if (isValidDateString(eventDate)) {
+      criticalDatesInWindow.add(eventDate);
+    }
+  }
 
   const matchedSuper = [];
   const matchedCritical = [];
@@ -218,13 +252,25 @@ export function buildDigest(events = [], options = {}) {
     if (!event) continue;
 
     if (event.isSuperVolatility) {
-      const rDate = event.resonanceDate || String(event.start || '').slice(0, 10);
+      const explicitResonanceDate = String(event.resonanceDate || '').trim();
+      const rDate = explicitResonanceDate || String(event.start || '').trim().slice(0, 10);
+      const constituents = Array.isArray(event.constituentEvents) ? event.constituentEvents : [];
+      const hasPendingConstituentInWindow =
+        constituents.some(
+          (item) =>
+            item &&
+            typeof item === 'object' &&
+            (item.level ?? 'critical') === 'critical' &&
+            inWindow(item)
+        ) || (isValidDateString(rDate) && criticalDatesInWindow.has(rDate));
+
       const matchesDailyResonance =
-        mode === 'daily' && (rDate === baseDate || rDate === nextDate || inWindow(event));
+        mode === 'daily' && (inWindow(event) || hasPendingConstituentInWindow);
       const matchesWeeklyResonance =
         mode === 'weekly' &&
-        ((isValidDateString(rDate) && rDate >= baseDate && rDate < weekEndExclusiveDate) ||
-          inWindow(event));
+        (isValidDateString(explicitResonanceDate)
+          ? explicitResonanceDate >= baseDate && explicitResonanceDate < weekEndExclusiveDate
+          : inWindow(event));
 
       if (matchesDailyResonance || matchesWeeklyResonance) {
         matchedSuper.push(event);
@@ -255,8 +301,8 @@ export function buildDigest(events = [], options = {}) {
       windowStart: windowStartIso,
       windowEnd: windowEndIso,
       title: `🔴 红级交易风险预警（${baseDate}）`,
-      body: `北京时间 ${baseDate} 00:00 ~ ${nextDate} 06:00 窗口内无红级事件与超级波动日预警。`,
-      markdown: `北京时间 ${baseDate} 00:00 ~ ${nextDate} 06:00 窗口内无红级事件与超级波动日预警。`,
+      body: `北京时间 ${baseDate} 06:00 ~ ${nextDate} 06:00 窗口内无红级事件与超级波动日预警。`,
+      markdown: `北京时间 ${baseDate} 06:00 ~ ${nextDate} 06:00 窗口内无红级事件与超级波动日预警。`,
       totalCount: 0,
       superVolatilityCount: 0,
       criticalCount: 0,
@@ -283,7 +329,7 @@ export function buildDigest(events = [], options = {}) {
   if (mode === 'weekly') {
     lines.push(`覆盖周期（北京时间）：${baseDate} ~ ${weekEndInclusiveDate}`);
   } else {
-    lines.push(`覆盖窗口（北京时间）：${baseDate} 00:00 ~ ${nextDate} 06:00`);
+    lines.push(`覆盖窗口（北京时间）：${baseDate} 06:00 ~ ${nextDate} 06:00`);
   }
 
   if (superVolatilityEvents.length > 0) {
@@ -412,23 +458,100 @@ export function buildBarkPayload(digest) {
   };
 }
 
-export async function sendFeishu(webhookUrl, digest, fetchImpl = globalThis.fetch) {
+function resolveTimeoutMs(timeoutMs) {
+  if (timeoutMs === undefined || timeoutMs === null) return DEFAULT_HTTP_TIMEOUT_MS;
+  const parsed = Number(timeoutMs);
+  if (!Number.isFinite(parsed) || parsed <= 0) {
+    throw new Error(`Invalid timeoutMs "${timeoutMs}". Expected a positive number.`);
+  }
+  return parsed;
+}
+
+function extractSensitiveTokens(rawUrl) {
+  const trimmed = String(rawUrl ?? '').trim();
+  if (!trimmed) return [];
+  const tokens = [trimmed];
+  const normalized = trimmed.replace(/\/+$/, '');
+  if (normalized && normalized !== trimmed) {
+    tokens.push(normalized);
+  }
+  try {
+    const parsed = new URL(trimmed);
+    const segments = parsed.pathname.split('/').filter(Boolean);
+    const lastSegment = segments[segments.length - 1];
+    if (lastSegment && lastSegment.length >= 6) {
+      tokens.push(lastSegment);
+    }
+    if (parsed.search) {
+      tokens.push(parsed.search);
+    }
+  } catch {
+    // Ignore non-URL strings
+  }
+  return tokens;
+}
+
+function sanitizeErrorMessage(message, secretUrls = []) {
+  let sanitized = String(message ?? '');
+  const tokens = secretUrls
+    .flatMap((url) => extractSensitiveTokens(url))
+    .filter(Boolean)
+    .sort((a, b) => b.length - a.length);
+
+  for (const token of tokens) {
+    sanitized = sanitized.split(token).join('[REDACTED]');
+  }
+
+  sanitized = sanitized
+    .replace(
+      /https?:\/\/open\.feishu\.cn\/open-apis\/bot\/v2\/hook\/[^\s'"`]+/gi,
+      'https://open.feishu.cn/open-apis/bot/v2/hook/[REDACTED]'
+    )
+    .replace(/https?:\/\/api\.day\.app\/[^\s'"`]+/gi, 'https://api.day.app/[REDACTED]');
+
+  return sanitized;
+}
+
+function isTimeoutError(err) {
+  return err?.name === 'TimeoutError' || err?.name === 'AbortError';
+}
+
+export async function sendFeishu(webhookUrl, digest, fetchImpl = globalThis.fetch, options = {}) {
+  let resolvedFetch = fetchImpl;
+  let resolvedOptions = options;
+  if (fetchImpl && typeof fetchImpl === 'object' && typeof fetchImpl !== 'function') {
+    resolvedOptions = fetchImpl;
+    resolvedFetch = resolvedOptions.fetchImpl ?? globalThis.fetch;
+  }
+
   const trimmedUrl = String(webhookUrl ?? '').trim();
   if (!trimmedUrl) {
     throw new Error('Feishu webhook URL is empty.');
   }
-  if (typeof fetchImpl !== 'function') {
+  if (typeof resolvedFetch !== 'function') {
     throw new Error('No fetch implementation available for sendFeishu.');
   }
 
+  const timeoutMs = resolveTimeoutMs(resolvedOptions?.timeoutMs);
   const payload = buildFeishuPayload(digest);
-  const response = await fetchImpl(trimmedUrl, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  });
+  let response;
+  try {
+    response = await resolvedFetch(trimmedUrl, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(timeoutMs)
+    });
+  } catch (err) {
+    if (isTimeoutError(err)) {
+      throw new Error(`Feishu webhook request timed out after ${timeoutMs}ms.`);
+    }
+    throw new Error(
+      `Feishu webhook request failed: ${sanitizeErrorMessage(err?.message || String(err), [trimmedUrl])}`
+    );
+  }
 
   if (!response.ok) {
     throw new Error(`Feishu webhook request failed with HTTP ${response.status}.`);
@@ -444,7 +567,10 @@ export async function sendFeishu(webhookUrl, digest, fetchImpl = globalThis.fetc
   if (data && typeof data === 'object') {
     const code = data.code ?? data.StatusCode;
     if (code !== undefined && code !== 0) {
-      throw new Error(`Feishu webhook returned error code ${code}: ${data.msg || data.StatusMessage || 'unknown error'}`);
+      const detail = sanitizeErrorMessage(data.msg || data.StatusMessage || 'unknown error', [
+        trimmedUrl
+      ]);
+      throw new Error(`Feishu webhook returned error code ${code}: ${detail}`);
     }
   }
 
@@ -455,23 +581,42 @@ export async function sendFeishu(webhookUrl, digest, fetchImpl = globalThis.fetc
   };
 }
 
-export async function sendBark(barkUrl, digest, fetchImpl = globalThis.fetch) {
+export async function sendBark(barkUrl, digest, fetchImpl = globalThis.fetch, options = {}) {
+  let resolvedFetch = fetchImpl;
+  let resolvedOptions = options;
+  if (fetchImpl && typeof fetchImpl === 'object' && typeof fetchImpl !== 'function') {
+    resolvedOptions = fetchImpl;
+    resolvedFetch = resolvedOptions.fetchImpl ?? globalThis.fetch;
+  }
+
   const normalizedUrl = normalizeBarkUrl(barkUrl);
   if (!normalizedUrl) {
     throw new Error('Bark URL is empty.');
   }
-  if (typeof fetchImpl !== 'function') {
+  if (typeof resolvedFetch !== 'function') {
     throw new Error('No fetch implementation available for sendBark.');
   }
 
+  const timeoutMs = resolveTimeoutMs(resolvedOptions?.timeoutMs);
   const payload = buildBarkPayload(digest);
-  const response = await fetchImpl(normalizedUrl, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json; charset=utf-8'
-    },
-    body: JSON.stringify(payload)
-  });
+  let response;
+  try {
+    response = await resolvedFetch(normalizedUrl, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json; charset=utf-8'
+      },
+      body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(timeoutMs)
+    });
+  } catch (err) {
+    if (isTimeoutError(err)) {
+      throw new Error(`Bark push request timed out after ${timeoutMs}ms.`);
+    }
+    throw new Error(
+      `Bark push request failed: ${sanitizeErrorMessage(err?.message || String(err), [barkUrl, normalizedUrl])}`
+    );
+  }
 
   if (!response.ok) {
     throw new Error(`Bark push request failed with HTTP ${response.status}.`);
@@ -485,7 +630,8 @@ export async function sendBark(barkUrl, digest, fetchImpl = globalThis.fetch) {
   }
 
   if (data && typeof data === 'object' && data.code !== undefined && data.code !== 200) {
-    throw new Error(`Bark push returned error code ${data.code}: ${data.message || 'unknown error'}`);
+    const detail = sanitizeErrorMessage(data.message || 'unknown error', [barkUrl, normalizedUrl]);
+    throw new Error(`Bark push returned error code ${data.code}: ${detail}`);
   }
 
   return {
@@ -585,20 +731,30 @@ export async function runDigest(options = {}) {
     `[risk-digest] 开始发送 mode=${mode} date=${date}（${channelStatusSummary(hasFeishu, hasBark)}）`
   );
 
+  const sendOptions = options.timeoutMs !== undefined ? { timeoutMs: options.timeoutMs } : {};
+  const secretUrls = [feishuUrl, env?.BARK_URL, barkUrl];
   const tasks = [];
   if (hasFeishu) {
     tasks.push(
-      sendFeishu(feishuUrl, digest, fetchImpl).then(
+      sendFeishu(feishuUrl, digest, fetchImpl, sendOptions).then(
         (res) => ({ ...res }),
-        (err) => ({ channel: 'feishu', ok: false, error: err?.message || String(err) })
+        (err) => ({
+          channel: 'feishu',
+          ok: false,
+          error: sanitizeErrorMessage(err?.message || String(err), secretUrls)
+        })
       )
     );
   }
   if (hasBark) {
     tasks.push(
-      sendBark(barkUrl, digest, fetchImpl).then(
+      sendBark(barkUrl, digest, fetchImpl, sendOptions).then(
         (res) => ({ ...res }),
-        (err) => ({ channel: 'bark', ok: false, error: err?.message || String(err) })
+        (err) => ({
+          channel: 'bark',
+          ok: false,
+          error: sanitizeErrorMessage(err?.message || String(err), secretUrls)
+        })
       )
     );
   }
@@ -635,7 +791,11 @@ async function main() {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   main().catch((err) => {
-    console.error(`[risk-digest] 执行异常：${err?.message || err}`);
+    const safeMessage = sanitizeErrorMessage(err?.message || String(err), [
+      process.env.FEISHU_WEBHOOK_URL,
+      process.env.BARK_URL
+    ]);
+    console.error(`[risk-digest] 执行异常：${safeMessage}`);
     process.exitCode = 1;
   });
 }

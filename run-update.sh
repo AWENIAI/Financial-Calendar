@@ -18,13 +18,31 @@ npm run update-earnings
 npm run update-released-earnings-analysis
 npm run generate
 
+shopt -s nullglob
+FIXED_FILES=(data/fixed-events-*.json)
+OPTIONAL_SYNC_FILES=()
+for f in \
+  data/cffex-followup-review.json \
+  data/risk-events.json \
+  README.md \
+  README.backup.md \
+  CHANGELOG.md \
+  package.json \
+  package-lock.json \
+  scripts/risk-calendar/send-risk-digest.mjs; do
+  if [ -e "$f" ]; then
+    OPTIONAL_SYNC_FILES+=("$f")
+  fi
+done
+
 /opt/Financial-Calendar/ops/calendar-git-sync.sh /opt/Financial-Calendar \
   "chore: auto-sync financial calendar update" \
   data/cffex-position-watch.json \
   data/us-megacap-earnings.json \
+  "${FIXED_FILES[@]}" \
   public/calendar/GLOBAL_KEY.ics \
-  README.md README.backup.md \
-  package.json package-lock.json \
+  public/calendar/CRITICAL_ONLY.ics \
+  "${OPTIONAL_SYNC_FILES[@]}" \
   scripts/risk-calendar/update-cffex-position-watch.mjs \
   scripts/risk-calendar/update-cffex-followup-review.mjs \
   scripts/risk-calendar/update-us-megacap-earnings.mjs \
