@@ -410,13 +410,14 @@ function eventFromFixedSpec(spec) {
 
   const { kind, date, startTime, endTime, label, ...overrides } = spec;
   const resolvedLevel = overrides.level || template.level;
+  const endDate = endTime && startTime && endTime < startTime ? shiftIsoDate(date, 1) : date;
 
   return {
     ...template,
     ...overrides,
     title: template.title({ ...spec, label }),
     start: withChinaTimezone(date, startTime),
-    end: withChinaTimezone(date, endTime),
+    end: withChinaTimezone(endDate, endTime),
     timezone: 'Asia/Shanghai',
     timeStatus: spec.timeStatus || spec.scheduleStatus || template.timeStatus || 'confirmed',
     levelLabel: LEVEL_META[resolvedLevel]?.label || LEVEL_META[template.level].label
@@ -660,6 +661,26 @@ function eventDateTimeLabel(event) {
   return `${match[1]}-${match[2]}-${match[3]} ${match[4]}:${match[5]} 北京时间`;
 }
 
+function ensureEndAfterStart(startIso, endIso) {
+  const startMs = Date.parse(startIso);
+  const endMs = Date.parse(endIso);
+  if (!Number.isFinite(startMs) || !Number.isFinite(endMs) || endMs >= startMs) {
+    return endIso;
+  }
+
+  const endMatch = String(endIso || '').match(SPECIFIC_TIME_RE);
+  if (endMatch) {
+    const [, year, month, day, hour, minute, second = '00', tz = '+08:00'] = endMatch;
+    const nextDate = shiftIsoDate(`${year}-${month}-${day}`, 1);
+    const shiftedEnd = `${nextDate}T${hour}:${minute}:${second}${tz}`;
+    if (Date.parse(shiftedEnd) >= startMs) {
+      return shiftedEnd;
+    }
+  }
+
+  return addMinutesToIso(startIso, 30);
+}
+
 export function eventDisplayDateTime(event, time) {
   const isDateOnly =
     Boolean(event?.allDay) ||
@@ -668,7 +689,9 @@ export function eventDisplayDateTime(event, time) {
 
   if (!isDateOnly) {
     if (time === CALENDAR_DISPLAY_START_TIME) return event.start;
-    if (event.end && SPECIFIC_TIME_RE.test(String(event.end))) return event.end;
+    if (event.end && SPECIFIC_TIME_RE.test(String(event.end))) {
+      return ensureEndAfterStart(event.start, event.end);
+    }
     return addMinutesToIso(event.start, 30);
   }
 
@@ -897,7 +920,7 @@ function buildEarningsActionLines(event) {
   ];
 }
 
-function buildEarningsDescription(event, meta) {
+function buildEarningsDescription(event, meta, calendarName = DEFAULT_CALENDAR_NAME) {
   const { eps, estimates } = extractEarningsContext(event);
   const mainTicker = event.ticker || event.assets[0];
   const companyLabel = event.companyChineseName && event.companyEnglishName
@@ -907,7 +930,7 @@ function buildEarningsDescription(event, meta) {
   const phase = event.analysisPhase || 'A';
 
   return [
-    `日历名称：${DEFAULT_CALENDAR_NAME}`,
+    `日历名称：${calendarName}`,
     `事件标题：${summary(event)}`,
     `事件时间：${eventDateTimeLabel(event)}`,
     `风险等级：${event.levelLabel || meta.label}`,
@@ -951,14 +974,14 @@ function buildEarningsDescription(event, meta) {
   ].join('\n');
 }
 
-function buildSuperVolatilityDescription(event, meta) {
+function buildSuperVolatilityDescription(event, meta, calendarName = DEFAULT_CALENDAR_NAME) {
   const timelineLines = (event.constituentEvents || []).map((item) => {
     const startTime = String(item.start || '').slice(11, 16) || '全天';
     return `- ⏰ ${startTime} 北京时间｜[${marketTag(item.market)}] ${item.title}`;
   });
 
   return [
-    `日历名称：${DEFAULT_CALENDAR_NAME}`,
+    `日历名称：${calendarName}`,
     `事件标题：${summary(event)}`,
     `预警时间：${eventDateTimeLabel(event)}`,
     `共振目标日期：${event.resonanceDate}`,
@@ -983,10 +1006,10 @@ function buildSuperVolatilityDescription(event, meta) {
   ].join('\n');
 }
 
-function buildDescription(event) {
+function buildDescription(event, calendarName = DEFAULT_CALENDAR_NAME) {
   const meta = LEVEL_META[event.level];
-  if (event.isSuperVolatility) return buildSuperVolatilityDescription(event, meta);
-  if (event.category === 'Earnings / US Megacap') return buildEarningsDescription(event, meta);
+  if (event.isSuperVolatility) return buildSuperVolatilityDescription(event, meta, calendarName);
+  if (event.category === 'Earnings / US Megacap') return buildEarningsDescription(event, meta, calendarName);
   if (event.category === 'Derivatives / CFFEX Position Watch' && event.cffexPositionAnalysis) {
     const analysis = event.cffexPositionAnalysis;
     const citic = analysis.citic.overall;
@@ -1015,7 +1038,7 @@ function buildDescription(event) {
   }
 
   return [
-    `日历名称：${DEFAULT_CALENDAR_NAME}`,
+    `日历名称：${calendarName}`,
     `事件标题：${summary(event)}`,
     `事件时间：${eventDateTimeLabel(event)}`,
     `风险等级：${event.levelLabel || meta.label}`,
@@ -1075,7 +1098,39 @@ export function alarmTriggersForEvent(event, meta = LEVEL_META[event?.level]) {
   return meta?.alarmTriggers || [];
 }
 
-export function renderEvent(event) {
+export function foldIcsLine(line, maxOctets = 75) {
+  const text = String(line ?? '');
+  if (Buffer.byteLength(text, 'utf8') <= maxOctets) {
+    return text;
+  }
+
+  const segments = [];
+  let current = '';
+  let currentBytes = 0;
+
+  for (const ch of text) {
+    const chBytes = Buffer.byteLength(ch, 'utf8');
+    if (currentBytes > 0 && currentBytes + chBytes > maxOctets) {
+      segments.push(current);
+      current = ` ${ch}`;
+      currentBytes = 1 + chBytes;
+    } else {
+      current += ch;
+      currentBytes += chBytes;
+    }
+  }
+
+  if (current) {
+    segments.push(current);
+  }
+
+  return segments.join('\r\n');
+}
+
+export function renderEvent(event, calendarName = DEFAULT_CALENDAR_NAME) {
+  const resolvedCalendarName = typeof calendarName === 'string'
+    ? calendarName
+    : calendarName?.name || DEFAULT_CALENDAR_NAME;
   const meta = LEVEL_META[event.level];
   const displayStart = eventDisplayDateTime(event, CALENDAR_DISPLAY_START_TIME);
   const displayEnd = eventDisplayDateTime(event, CALENDAR_DISPLAY_END_TIME);
@@ -1089,7 +1144,7 @@ export function renderEvent(event) {
     `DTEND;TZID=Asia/Shanghai:${formatDateTime(displayEnd)}`,
     `LOCATION:${escapeText(event.location)}`,
     `SUMMARY:${escapeText(summary(event))}`,
-    `DESCRIPTION:${escapeText(buildDescription(event))}`,
+    `DESCRIPTION:${escapeText(buildDescription(event, resolvedCalendarName))}`,
     'CATEGORIES:交易风险',
     'TRANSP:TRANSPARENT',
     `X-RISK-LEVEL:${event.levelLabel || meta.label}`,
@@ -1100,7 +1155,7 @@ export function renderEvent(event) {
 }
 
 export function renderCalendar(calendar, events) {
-  return [
+  const rawLines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
     'PRODID:-//AWEN Financial Calendar//阿文风险提醒日历//ZH-CN',
@@ -1118,10 +1173,15 @@ export function renderCalendar(calendar, events) {
     'TZNAME:CST',
     'END:STANDARD',
     'END:VTIMEZONE',
-    ...events.map(renderEvent),
+    ...events.map((event) => renderEvent(event, calendar.name)),
     'END:VCALENDAR',
     ''
-  ].join('\r\n');
+  ];
+
+  return rawLines
+    .flatMap((entry) => entry.split('\r\n'))
+    .map((line) => foldIcsLine(line))
+    .join('\r\n');
 }
 
 export function generateCalendars(options = {}) {

@@ -135,14 +135,14 @@
     },
     {
       "kind": "us-fomc",
-      "label": "10月货币政策战略会议",
+      "label": "10月战略与政策沟通评估会议（无利率投票）",
       "date": "2027-10-28",
       "startTime": "02:00",
       "endTime": "03:00",
       "timeStatus": "confirmed",
       "scheduleStatus": "confirmed",
       "source": "Federal Reserve 2027 FOMC Calendar",
-      "note": "美联储官网标注为 Monetary Policy Strategy Meeting（美东 2027-10-26 至 10-27），当日与美国 9 月 PCE 共振"
+      "note": "战略与政策沟通评估会议（无利率投票）；美联储官网标注为 Monetary Policy Strategy Meeting（美东 2027-10-26 至 10-27），当日与美国 9 月 PCE 共振"
     },
     {
       "kind": "us-fomc",
@@ -667,8 +667,8 @@
       "endTime": "23:30",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe VIX Options Expiration Rule"
-    },
+      "source": "Cboe VIX Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-vix",
       "label": "2月标准到期",
@@ -677,8 +677,8 @@
       "endTime": "23:30",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe VIX Options Expiration Rule"
-    },
+      "source": "Cboe VIX Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-vix",
       "label": "3月标准到期",
@@ -687,8 +687,8 @@
       "endTime": "22:30",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe VIX Options Expiration Rule"
-    },
+      "source": "Cboe VIX Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-vix",
       "label": "4月标准到期",
@@ -697,8 +697,8 @@
       "endTime": "22:30",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe VIX Options Expiration Rule"
-    },
+      "source": "Cboe VIX Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-vix",
       "label": "5月标准到期（六月节调整）",
@@ -708,6 +708,7 @@
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
       "source": "Cboe VIX Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/",
       "note": "因 2027-06-18 美国六月节补休，按 30 天顺推规则提前至周二 2027-05-18"
     },
     {
@@ -718,8 +719,8 @@
       "endTime": "22:30",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe VIX Options Expiration Rule"
-    },
+      "source": "Cboe VIX Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-vix",
       "label": "7月标准到期",
@@ -728,8 +729,8 @@
       "endTime": "22:30",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe VIX Options Expiration Rule"
-    },
+      "source": "Cboe VIX Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-vix",
       "label": "8月标准到期",
@@ -738,8 +739,8 @@
       "endTime": "22:30",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe VIX Options Expiration Rule"
-    },
+      "source": "Cboe VIX Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-vix",
       "label": "9月标准到期",
@@ -748,8 +749,8 @@
       "endTime": "22:30",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe VIX Options Expiration Rule"
-    },
+      "source": "Cboe VIX Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-vix",
       "label": "10月标准到期",
@@ -758,8 +759,8 @@
       "endTime": "22:30",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe VIX Options Expiration Rule"
-    },
+      "source": "Cboe VIX Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-vix",
       "label": "11月标准到期",
@@ -768,18 +769,18 @@
       "endTime": "23:30",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe VIX Options Expiration Rule"
-    },
+      "source": "Cboe VIX Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-vix",
       "label": "12月标准到期",
-      "date": "2027-12-15",
+      "date": "2027-12-22",
       "startTime": "22:30",
       "endTime": "23:30",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe VIX Options Expiration Rule"
-    },
+      "source": "Cboe VIX Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
 
     {
       "kind": "us-index-last-trade",
@@ -789,8 +790,8 @@
       "endTime": "05:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-index-last-trade",
       "label": "2月 AM-settled 指数期权",
@@ -799,8 +800,8 @@
       "endTime": "05:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-index-last-trade",
       "label": "3月 AM-settled 指数期权",
@@ -809,8 +810,8 @@
       "endTime": "04:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-index-last-trade",
       "label": "4月 AM-settled 指数期权",
@@ -819,8 +820,8 @@
       "endTime": "04:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-index-last-trade",
       "label": "5月 AM-settled 指数期权",
@@ -829,8 +830,8 @@
       "endTime": "04:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-index-last-trade",
       "label": "6月 AM-settled 指数期权（六月节提前）",
@@ -840,6 +841,7 @@
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
       "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/",
       "note": "因 2027-06-18 六月节补休，AM-settled 指数期权最后交易日提前至美东周三 2027-06-16 收盘（北京时间次日 03:00-04:00）"
     },
     {
@@ -850,8 +852,8 @@
       "endTime": "04:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-index-last-trade",
       "label": "8月 AM-settled 指数期权",
@@ -860,8 +862,8 @@
       "endTime": "04:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-index-last-trade",
       "label": "9月 AM-settled 指数期权",
@@ -870,8 +872,8 @@
       "endTime": "04:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-index-last-trade",
       "label": "10月 AM-settled 指数期权",
@@ -880,8 +882,8 @@
       "endTime": "04:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-index-last-trade",
       "label": "11月 AM-settled 指数期权",
@@ -890,8 +892,8 @@
       "endTime": "05:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-index-last-trade",
       "label": "12月 AM-settled 指数期权",
@@ -900,8 +902,8 @@
       "endTime": "05:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
 
     {
       "kind": "us-opex",
@@ -911,8 +913,8 @@
       "endTime": "05:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-opex",
       "label": "2月月度期权",
@@ -921,8 +923,8 @@
       "endTime": "05:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-opex",
       "label": "3月月度期权（四巫日）",
@@ -932,6 +934,7 @@
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
       "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/",
       "note": "季度四巫日（Quadruple Witching），美东周五 2027-03-19 收盘窗口"
     },
     {
@@ -942,8 +945,8 @@
       "endTime": "04:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-opex",
       "label": "5月月度期权",
@@ -952,8 +955,8 @@
       "endTime": "04:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-opex",
       "label": "6月月度期权（四巫日，六月节提前）",
@@ -963,6 +966,7 @@
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
       "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/",
       "note": "因 2027-06-19 为周六、美股六月节补休 2027-06-18（周五），季度四巫日提前至美东周四 2027-06-17 收盘（北京时间 2027-06-18 03:00-04:00）"
     },
     {
@@ -973,8 +977,8 @@
       "endTime": "04:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-opex",
       "label": "8月月度期权",
@@ -983,8 +987,8 @@
       "endTime": "04:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-opex",
       "label": "9月月度期权（四巫日）",
@@ -994,6 +998,7 @@
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
       "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/",
       "note": "季度四巫日（Quadruple Witching），美东周五 2027-09-17 收盘窗口"
     },
     {
@@ -1004,8 +1009,8 @@
       "endTime": "04:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-opex",
       "label": "11月月度期权",
@@ -1014,8 +1019,8 @@
       "endTime": "05:00",
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
-      "source": "Cboe Standard Monthly Options Expiration Rule"
-    },
+      "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/"},
     {
       "kind": "us-opex",
       "label": "12月月度期权（四巫日）",
@@ -1025,6 +1030,7 @@
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
       "source": "Cboe Standard Monthly Options Expiration Rule",
+      "sourceUrl": "https://www.cboe.com/about/hours/us-options/",
       "note": "季度四巫日（Quadruple Witching），美东周五 2027-12-17 收盘窗口"
     },
 
@@ -1119,7 +1125,7 @@
       "timeStatus": "rule-based",
       "scheduleStatus": "rule-based",
       "source": "CFFEX 3rd Friday Rule",
-      "note": "2027 中秋为 9 月 15 日，第三个周五 2027-09-17 正常交易"
+      "note": "2027 中秋为 09-15，待国务院放假表公布复核是否顺延至 09-20"
     },
     {
       "kind": "cn-cffex",
