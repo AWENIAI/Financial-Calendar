@@ -31,6 +31,7 @@ permissions:
 jobs:
   send-digest:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - name: Checkout
@@ -40,9 +41,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20'
-
-      - name: Install dependencies
-        run: npm ci || npm install
 
       - name: Send risk calendar digest
         env:

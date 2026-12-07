@@ -38,9 +38,6 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      - name: Run calendar regression tests
-        run: npm test
-
       - name: Show trigger time
         run: |
           echo "UTC now: $(date -u '+%Y-%m-%d %H:%M:%S %Z')"
@@ -61,10 +58,13 @@ jobs:
       - name: Regenerate ICS files
         run: npm run generate
 
+      - name: Run calendar regression tests
+        run: npm test
+
       - name: Detect changes
         id: changes
         run: |
-          if git diff --quiet; then
+          if [ -z "$(git status --porcelain)" ]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -82,14 +82,18 @@ jobs:
           shopt -s nullglob
           FIXED_FILES=(data/fixed-events-*.json)
           OPTIONAL_FILES=()
-          for f in README.md README.backup.md CHANGELOG.md package.json package-lock.json; do
+          for f in data/cffex-followup-review.json README.md README.backup.md CHANGELOG.md package.json package-lock.json; do
             if [ -e "$f" ]; then
               OPTIONAL_FILES+=("$f")
             fi
           done
           git add -A public/calendar data/risk-events.json "${FIXED_FILES[@]}" data/us-megacap-earnings.json data/cffex-position-watch.json "${OPTIONAL_FILES[@]}" scripts/risk-calendar
-          git commit -m "chore: update risk calendar feed"
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update risk calendar feed"
+            git push
+          else
+            echo "No staged changes to commit."
+          fi
 
       - name: Setup Pages
         if: steps.changes.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
