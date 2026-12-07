@@ -1,37 +1,58 @@
 # Financial Calendar｜阿文风险提醒日历
 
-A股、港股、美股交易风险事件的 ICS 订阅日历。
+A股、港股、美股交易风险事件的 ICS 订阅与主动推送日历（当前版本：`v1.1.0`，覆盖 2026–2027 全年）。
 
-当前版本采用“单一 URL 订阅”方案：把 A股、港股、美股风险事件全部合成一个 `.ics` 文件，用户在 Apple Calendar / Google Calendar / Outlook 中通过一个 URL 订阅。
+当前版本采用**双订阅分流方案**，同时支持 Apple Calendar / Google Calendar / Outlook 订阅，以及 GitHub Actions 驱动的飞书 / Bark 主动推送闭环。
 
-## 订阅链接
+## 双订阅链接
 
-只使用这一个 GitHub Pages 订阅链接：
+按需选择全量覆盖版或极简低噪音版（可单独订阅，也可同时订阅并分别设置颜色）：
+
+1. **全量风险日历（`GLOBAL_KEY.ics`）** — 覆盖 A股、港股、美股全部关键宏观、衍生品、重点财报、中金所持仓与复盘事件（`🔴 极高` + `🟠 高`）：
 
 ```text
 https://aweniai.github.io/Financial-Calendar/calendar/GLOBAL_KEY.ics
 ```
 
-站点首页也可以直接打开：
+2. **低噪音红级精选（`CRITICAL_ONLY.ics`，推荐日常订阅）** — 仅保留 `🔴 critical` 红级事件与自动聚合的 `🚨 [共振预警] 超级波动日`，彻底告别日历刷屏：
+
+```text
+https://aweniai.github.io/Financial-Calendar/calendar/CRITICAL_ONLY.ics
+```
+
+站点首页（支持双订阅卡片展示与一键复制链接）：
 
 ```text
 https://aweniai.github.io/Financial-Calendar/
 ```
 
-| 文件 | 内容 |
-|---|---|
-| `GLOBAL_KEY.ics` | 阿文风险提醒日历：A股、港股、美股关键事件合集 |
+| 文件 | 适用场景 | 包含内容 |
+|---|---|---|
+| `GLOBAL_KEY.ics` | 全局风险监控 | A股、港股、美股全部关键风险事件（`🔴 极高` + `🟠 高`）及共振预警 |
+| `CRITICAL_ONLY.ics` | 极简低噪音日常关注 | 仅保留 `🔴 critical` 事件（FOMC、非农、CPI、PCE 等）与 `🚨 [共振预警] 超级波动日` |
 
-## 事件等级
+## 事件等级与核心升级机制（v1.1.0）
 
 日历标题使用 emoji 表示风险等级，等级名称全部用中文：
 
 | 图标 | 等级 | 说明 |
 |---|---|---|
-| 🔴 | 极高 | 必须重点关注 |
-| 🟠 | 高 | 高风险提醒 |
+| 🚨 | 共振预警 | 同一天出现 `>=2` 个 `🔴 critical` 事件自动生成的超级波动日置顶预警 |
+| 🔴 | 极高 | 必须重点关注（如 FOMC、非农、CPI、PCE 等核心红级事件） |
+| 🟠 | 高 | 高风险提醒（常规宏观、衍生品到期、持仓与复盘等） |
 
-当前 `.ics` 只放入 🔴 和 🟠 事件，避免日历噪音过多。
+### 1. 真实北京时间与双节点 `VALARM` 提醒
+
+- **保留真实北京时间**：不再将事件时间强行覆写为 `08:00`，消除凌晨/晚间美股宏观事件被错置造成的提醒倒挂，完整保留真实北京时间（`Asia/Shanghai`）。
+- **`🔴 critical` 双节点提醒**：每条红级事件内置双 `VALARM`：
+  - `-PT12H`（会前 12 小时风控决策预警）：例如周四凌晨 `03:00` 的 FOMC 利率决议，会在周三下午 `15:00` 提前触发降杠杆/仓位决策预警；
+  - `-PT30M`（临门 30 分钟提醒）：数据或决议落地前的最后一次风险确认。
+- **`🟠 high` 提前提醒**：内置 `-PT30M` 临门提醒，避免高频打扰。
+
+### 2. 超级波动日共振聚合
+
+- 当同一自然日内出现 `>=2` 个 `🔴 critical` 事件（例如 FOMC + CPI 或 FOMC + PCE 同日叠加）时，生成器自动聚合生成一条置顶的 **`🚨 [共振预警] 超级波动日`** 事件。
+- 若共振事件包含凌晨释放的海外关键事件，共振预警时间自动前移至**前一日 `20:00` 美股盘前决策窗口**，确保在波动爆发前完成仓位应对。
 
 每条提醒会写入这 3 个核心部分：
 
@@ -46,14 +67,14 @@ https://aweniai.github.io/Financial-Calendar/
 1. 打开“设置”。
 2. 进入“日历” → “账户”。
 3. 点击“添加账户” → “其他” → “添加已订阅的日历”。
-4. 粘贴上方唯一 `.ics` 订阅链接。
+4. 粘贴上方任一 `.ics` 订阅链接（`GLOBAL_KEY.ics` 或 `CRITICAL_ONLY.ics`）。
 5. 保存后，在 Apple Calendar 中勾选该订阅日历。
 
 在 macOS：
 
 1. 打开“日历”应用。
 2. 菜单栏选择“文件” → “新建日历订阅”。
-3. 粘贴上方唯一 `.ics` 订阅链接。
+3. 粘贴上方任一 `.ics` 订阅链接。
 4. 设置自动刷新频率。
 5. 点击“好”。
 
@@ -63,18 +84,18 @@ https://aweniai.github.io/Financial-Calendar/
 2. 左侧找到“其他日历”。
 3. 点击 “+”。
 4. 选择“通过网址”。
-5. 粘贴上方唯一 `.ics` 订阅链接。
+5. 粘贴上方任一 `.ics` 订阅链接。
 6. 点击“添加日历”。
 
-注意：Google Calendar 对 URL 订阅日历的刷新频率不可控，可能不是实时刷新。
+注意：Google Calendar 对 URL 订阅日历的刷新频率不可控，可能不是实时刷新。如需稳定准时触达，建议结合下方「主动推送（飞书 / Bark）」使用。
 
-## 当前内置提醒范围
+## 当前内置提醒范围与多年度扩展
 
-当前版本内置 2026 年全年固定时间/规则型关键风险事件。
+当前版本已内置 **2026 与 2027 全年**固定时间/规则型关键风险事件。生成器会自动扫描并合并所有符合 `data/fixed-events-*.json` 命名规则的年度数据文件，未来新增年份（如 `data/fixed-events-2028.json`）即可无缝扩展，无需修改代码逻辑。
 
 包含：
 
-1. 美股宏观与 Fed 事件：FOMC、非农、CPI、PPI、FOMC 纪要。
+1. 美股宏观与 Fed 事件：FOMC、非农、CPI、PCE、PPI、FOMC 纪要。
 2. 美股衍生品事件：VIX 期权到期、SPX / 月度 OPEX 风险窗口。
 3. 美股个股财报事件：35 个重点美股标的最新窗口财报；发布前进入阶段A预判，发布后进入阶段B复盘并归档留存。
 4. A股制度性事件：股指期货/期权月度交割、定期报告披露截止窗口。
@@ -94,6 +115,50 @@ https://aweniai.github.io/Financial-Calendar/
 - 历史反应
 - 应对策略
 
+## 主动推送（飞书 / Bark）GitHub Actions Secrets 一步配置指南
+
+为突破日历客户端被动刷新延迟，本项目内置主动推送工作流，支持通过 **飞书自定义机器人 Webhook** 或 **Bark** 准时推送风险摘要。
+
+### 1. 配置 Secrets（一步到位）
+
+在你的 GitHub 仓库页面按以下路径配置：
+
+```text
+Settings -> Secrets and variables -> Actions -> New repository secret
+```
+
+按需添加以下任意一个或两个 Secret：
+
+| Secret 名称 | 说明 | 示例格式（占位符） |
+|---|---|---|
+| `FEISHU_WEBHOOK_URL` | 飞书群自定义机器人 Webhook 地址 | `https://open.feishu.cn/open-apis/bot/v2/hook/<your-token>` |
+| `BARK_URL` | Bark 推送基础地址（含设备 Key） | `https://api.day.app/<your-device-key>` |
+
+> **安全与降级说明**：
+> - 未配置 `FEISHU_WEBHOOK_URL` 和 `BARK_URL` 时，推送脚本会自动优雅降级并以退出码 `0` 结束，不会导致 GitHub Actions Workflow 报错。
+> - 本仓为 Public 公开仓库，**严禁在代码、配置文件、文档或提交记录中硬编码任何真实 Webhook URL、Token 或设备 Key**。
+
+### 2. 定时推送计划与手动触发
+
+- **周度核弹总览**：每周一北京时间 `08:30` 自动触发，汇总当周全部核心风险事件与超级波动日。
+- **日度红级预警**：每周一至周五北京时间 `19:30` 自动触发，聚焦当日晚间及次日凌晨的红级风险与共振预警。
+- **手动演练（`workflow_dispatch`）**：可在 GitHub Actions 页面手动触发推送工作流，默认勾选 `dry_run: true`（仅打印预览报文不真实外发），确认无误后再按需关闭 `dry_run` 实发。
+
+### 3. 本地演练命令
+
+在本地无需配置任何真实 Webhook，即可运行干跑模式预览推送内容：
+
+```bash
+# 预览周度风险总览
+npm run digest:weekly:dry-run
+
+# 预览日度红级预警
+npm run digest:daily:dry-run
+
+# 指定日期预览日度预警（示例：2026-12-10）
+node scripts/risk-calendar/send-risk-digest.mjs --mode=daily --date=2026-12-10 --dry-run
+```
+
 ## 开发与更新方法
 
 在项目根目录执行：
@@ -102,32 +167,35 @@ https://aweniai.github.io/Financial-Calendar/
 npm run generate
 ```
 
-这个命令会读取：
+这个命令会自动读取并合并：
 
 ```text
 data/risk-events.json
-data/fixed-events-2026.json
+data/fixed-events-*.json   # 已内置 2026 与 2027 全年数据，支持未来年份自动扩展
 data/us-megacap-earnings.json
+data/cffex-position-watch.json
+data/cffex-followup-review.json
 ```
 
-然后生成唯一订阅文件：
+然后同步生成双订阅文件：
 
 ```text
 public/calendar/GLOBAL_KEY.ics
+public/calendar/CRITICAL_ONLY.ics
 ```
 
 ### 自动更新
 
-GitHub Actions 每个交易日北京时间 17:20 自动执行同一条链路：
+GitHub Actions 每个交易日北京时间 18:00 自动执行同一条链路：
 
 1. 抓取中金所 IH / IF / IC / IM 当日成交持仓排名，生成中信期货和前20机构净多/净空跟踪事件；所有已发布交易日记录按日期永久保留，新交易日只追加，同一交易日重跑只更新当天且不产生重复；如果当天不是交易日、节假日或数据尚未发布，则不回填旧交易日、不改写持仓跟踪文件，避免重复推送旧数据。
 2. 更新 35 个重点美股标的财报数据，并补抓当前时间前已经发布、但阶段B尚未完成的财报正文与复盘：先更新最近 30 天窗口内的新数据，再按官方来源搜索并抽取昨天及更早已发布财报的正文内容；已进入阶段B并生成分析的财报记录会归档锁定，后续自动更新不再覆盖或删除。
-3. 重新生成订阅文件。
+3. 重新生成双订阅文件（`GLOBAL_KEY.ics` 与 `CRITICAL_ONLY.ics`）。
 4. 如果内容有变化，自动提交并 push 到 `main`。
 5. 在同一个 workflow 里直接部署 GitHub Pages。
 6. 同步把本次变化明细写入 README 更新日志，并把上一个 README 保存到 `README.backup.md`。
 
-说明：中金所成交持仓排名属于收盘后数据。北京时间 5:00 只能拿到最近已发布交易日，不能代表当天收盘后的“本日数据”；因此自动任务放在交易日 17:20 执行。17:20 同时避开 GitHub Actions 整点高负载时段，并为中金所发布当日完整数据留出缓冲。GitHub cron 只能先限制为周一到周五，中国节假日由脚本通过“当天 IH/IF/IC/IM 数据是否完整发布”判断。
+说明：中金所成交持仓排名属于收盘后数据。北京时间 5:00 只能拿到最近已发布交易日，不能代表当天收盘后的“本日数据”；因此自动任务放在交易日 18:00（对应 UTC `0 10 * * 1-5`）执行，为中金所发布当日完整数据留出充足缓冲。GitHub cron 只能先限制为周一到周五，中国节假日由脚本通过“当天 IH/IF/IC/IM 数据是否完整发布”判断。
 
 这样 Pages 订阅链接和 GitHub README 会一起保持最新。
 
@@ -174,24 +242,25 @@ npm run generate
 
 ## ICS 订阅方案说明
 
-本项目当前使用静态 ICS 订阅方案：
+本项目采用「静态双 ICS 订阅 + 主动推送闭环」混合方案：
 
 ```text
-事件数据 → 生成 .ics 文件 → 固定 URL 订阅 → 日历客户端自动刷新
+多年度事件数据 → 生成双 .ics 文件 → 固定 URL 订阅（全量 / 红级低噪音）
+               ↘ GitHub Actions 定时推送 → 飞书 / Bark 主动触达
 ```
 
 优点：
 
-1. 不需要 Google OAuth。
-2. 不需要用户授权。
-3. Apple / Google / Outlook 都能订阅。
-4. 订阅链接固定，更新文件内容即可。
+1. 不需要 Google OAuth 或第三方授权。
+2. Apple / Google / Outlook 均可直接订阅，并可按需切换全量或红级精选。
+3. 订阅链接固定，数据更新后自动生效。
+4. 叠加飞书 / Bark 主动推送后，可弥补日历客户端刷新延迟。
 
 限制：
 
-1. Google Calendar 刷新频率不可控。
-2. 不适合私人持仓或敏感数据。
-3. 不能像 Google Calendar API 那样强制立即更新、删除或改期。
+1. Google Calendar 对 URL 订阅日历的刷新频率不可控。
+2. 公开仓库不适合存放私人持仓或敏感数据。
+3. 静态 ICS 不能像 Google Calendar API 那样强制客户端秒级刷新。
 
 ## 更新日志
 

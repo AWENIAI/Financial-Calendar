@@ -1,0 +1,76 @@
+name: Push Risk Calendar Digest
+
+on:
+  schedule:
+    # 每周一北京时间 08:30（UTC 周一 00:30）推送本周核弹日程总览
+    - cron: '30 0 * * 1'
+    # 周一至周五北京时间 19:30（UTC 周一至周五 11:30）推送当日及次日凌晨红级预警
+    - cron: '30 11 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: '推送模式（daily：当日及次日凌晨红级预警 / weekly：本周核弹日程总览）'
+        type: choice
+        default: 'daily'
+        options:
+          - daily
+          - weekly
+      dry_run:
+        description: '仅演练渲染，不向外部渠道发送消息'
+        type: boolean
+        default: true
+      date:
+        description: '可选：指定基准北京时间日期（YYYY-MM-DD，留空则使用当日）'
+        type: string
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  send-digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Send risk calendar digest
+        env:
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          BARK_URL: ${{ secrets.BARK_URL }}
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          INPUT_MODE: ${{ inputs.mode }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+          INPUT_DATE: ${{ inputs.date }}
+        run: |
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            if [ "$EVENT_SCHEDULE" = "30 0 * * 1" ]; then
+              MODE="weekly"
+            else
+              MODE="daily"
+            fi
+          else
+            MODE="${INPUT_MODE:-daily}"
+          fi
+
+          ARGS=("--mode=${MODE}")
+
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            if [ "$INPUT_DRY_RUN" = "true" ]; then
+              ARGS+=("--dry-run")
+            fi
+            if [ -n "$INPUT_DATE" ]; then
+              ARGS+=("--date=${INPUT_DATE}")
+            fi
+          fi
+
+          node scripts/risk-calendar/send-risk-digest.mjs "${ARGS[@]}"
