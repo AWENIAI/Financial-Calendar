@@ -170,7 +170,8 @@ function formatConstituentList(event, summaryFn) {
   return list.map((item) => {
     if (typeof item === 'string') return `  - ${item}`;
     const timePart = item?.start ? `${formatBeijingShortTime(item)} ` : '';
-    const titlePart = item?.title ? formatEventSummary(item, summaryFn) : String(item);
+    const normalizedItem = { level: 'critical', ...item };
+    const titlePart = normalizedItem?.title ? formatEventSummary(normalizedItem, summaryFn) : String(item);
     return `  - ${timePart}${titlePart}`;
   });
 }

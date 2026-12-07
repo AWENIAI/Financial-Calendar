@@ -492,6 +492,7 @@ export function buildSuperVolatilityEvents(baseEvents) {
       start: item.start,
       end: item.end,
       market: item.market,
+      level: item.level || 'critical',
       category: item.category
     }));
 
@@ -644,12 +645,12 @@ function marketTag(market) {
 function eventEmoji(event, meta) {
   if (event.category === 'Earnings / US Megacap') return '📊';
   if (event.category === 'Derivatives / CFFEX Follow-up Review') return '🧪';
-  return meta.emoji;
+  return meta?.emoji || '⚠️';
 }
 
 export function summary(event) {
   if (event.isSuperVolatility) return event.title;
-  const meta = LEVEL_META[event.level];
+  const meta = LEVEL_META[event.level] || LEVEL_META.high;
   return `${eventEmoji(event, meta)} [${marketTag(event.market)}] ${event.title}`;
 }
 
