@@ -8,51 +8,41 @@ import { WATCHLIST as US_EARNINGS_WATCHLIST } from './update-us-megacap-earnings
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const rootDir = path.resolve(__dirname, '../..');
-const dataPath = path.join(rootDir, 'data/risk-events.json');
-const fixedEventsPath = path.join(rootDir, 'data/fixed-events-2026.json');
-const usMegacapEarningsPath = path.join(rootDir, 'data/us-megacap-earnings.json');
-const cffexPositionWatchPath = path.join(rootDir, 'data/cffex-position-watch.json');
+const dataDir = path.join(rootDir, 'data');
 const outputDir = path.join(rootDir, 'public/calendar');
 
-const LEVEL_META = {
+export const LEVEL_META = {
   critical: {
     emoji: '🔴',
     label: '极高',
-    alarmTriggers: ['-PT10M']
+    alarmTriggers: ['-PT12H', '-PT30M']
   },
   high: {
     emoji: '🟠',
     label: '高',
-    alarmTriggers: ['-PT10M']
+    alarmTriggers: ['-PT30M']
   }
 };
 
 const CALENDAR_DISPLAY_START_TIME = '08:00';
 const CALENDAR_DISPLAY_END_TIME = '09:00';
+const SPECIFIC_TIME_RE = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})(?::(\d{2}))?([+-]\d{2}:\d{2}|Z)?$/;
 const US_EARNINGS_WATCHLIST_SIZE = US_EARNINGS_WATCHLIST.length;
-const REAL_TIME_DISPLAY_CATEGORIES = new Set([
-  'Derivatives / CFFEX Position Watch',
-  'Derivatives / CFFEX Follow-up Review',
-  'Macro / Employment / ADP',
-  'Macro / Employment / Initial Claims',
-  'Macro / Employment / JOLTS',
-  'Macro / PCE',
-  'Macro / Consumption / Retail Sales',
-  'Macro / PMI / ISM Manufacturing',
-  'Macro / PMI / ISM Services',
-  'Macro / Growth / GDP',
-  'Macro / Sentiment / Michigan',
-  'Macro / PMI / S&P Global Flash'
-]);
 
-const CALENDARS = [
+export const CALENDARS = [
   {
     file: 'GLOBAL_KEY.ics',
     name: '阿文风险提醒日历',
     description: 'A股、港股、美股关键交易风险事件合集',
     filter: () => true
+  },
+  {
+    file: 'CRITICAL_ONLY.ics',
+    name: '阿文极简红级风险日历',
+    description: '仅保留红级极高风险事件与超级波动日共振预警的低噪音订阅',
+    filter: (event) => event.level === 'critical'
   }
-]
+];
 
 const DEFAULT_CALENDAR_NAME = CALENDARS[0].name;
 export const SUBSCRIBED_EARNINGS_SYMBOLS = new Set(US_EARNINGS_WATCHLIST.map((company) => company.symbol));
@@ -419,6 +409,7 @@ function eventFromFixedSpec(spec) {
   if (!template) throw new Error(`Unknown fixed event kind: ${spec.kind}`);
 
   const { kind, date, startTime, endTime, label, ...overrides } = spec;
+  const resolvedLevel = overrides.level || template.level;
 
   return {
     ...template,
@@ -427,14 +418,126 @@ function eventFromFixedSpec(spec) {
     start: withChinaTimezone(date, startTime),
     end: withChinaTimezone(date, endTime),
     timezone: 'Asia/Shanghai',
-    timeStatus: spec.timeStatus || template.timeStatus || 'confirmed',
-    levelLabel: LEVEL_META[template.level].label
+    timeStatus: spec.timeStatus || spec.scheduleStatus || template.timeStatus || 'confirmed',
+    levelLabel: LEVEL_META[resolvedLevel]?.label || LEVEL_META[template.level].label
   };
 }
 
-function readFixedEvents() {
-  const fixed = readJson(fixedEventsPath, { events: [] });
-  return fixed.events.map(eventFromFixedSpec);
+export function readFixedEvents(dir = dataDir) {
+  if (!fs.existsSync(dir)) return [];
+
+  const files = fs
+    .readdirSync(dir)
+    .filter((file) => /^fixed-events-\d{4}\.json$/.test(file))
+    .sort((a, b) => a.localeCompare(b));
+
+  if (files.length === 0) return [];
+
+  const events = [];
+  for (const file of files) {
+    const fixed = readJson(path.join(dir, file), { events: [] });
+    if (Array.isArray(fixed?.events)) {
+      events.push(...fixed.events.map(eventFromFixedSpec));
+    }
+  }
+  return events;
+}
+
+function shiftIsoDate(dateStr, deltaDays) {
+  const ms = new Date(`${dateStr}T00:00:00Z`).getTime() + deltaDays * 86400000;
+  return new Date(ms).toISOString().slice(0, 10);
+}
+
+function addMinutesToIso(value, minutes = 30) {
+  const match = String(value || '').match(SPECIFIC_TIME_RE);
+  if (!match) return value;
+  const [, year, month, day, hour, minute, second = '00', tz = '+08:00'] = match;
+  const shifted = new Date(
+    Date.UTC(Number(year), Number(month) - 1, Number(day), Number(hour), Number(minute), Number(second)) +
+      minutes * 60000
+  );
+  const pad = (n) => String(n).padStart(2, '0');
+  return `${shifted.getUTCFullYear()}-${pad(shifted.getUTCMonth() + 1)}-${pad(shifted.getUTCDate())}T${pad(
+    shifted.getUTCHours()
+  )}:${pad(shifted.getUTCMinutes())}:${pad(shifted.getUTCSeconds())}${tz}`;
+}
+
+function shortEventLabel(event) {
+  const title = String(event?.title || '').trim();
+  if (!title) return '';
+  return title.split('：')[0].trim() || title;
+}
+
+export function buildSuperVolatilityEvents(baseEvents) {
+  const byDate = new Map();
+  for (const event of baseEvents || []) {
+    if (event?.level !== 'critical' || event?.isSuperVolatility) continue;
+    const date = String(event.start || '').slice(0, 10);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) continue;
+    if (!byDate.has(date)) byDate.set(date, []);
+    byDate.get(date).push(event);
+  }
+
+  const superEvents = [];
+  for (const [resonanceDate, group] of Array.from(byDate.entries()).sort(([a], [b]) => a.localeCompare(b))) {
+    if (group.length < 2) continue;
+
+    const sorted = [...group].sort(
+      (a, b) => String(a.start || '').localeCompare(String(b.start || '')) || String(a.title || '').localeCompare(String(b.title || ''))
+    );
+
+    const constituentEvents = sorted.map((item) => ({
+      title: item.title,
+      shortLabel: shortEventLabel(item),
+      start: item.start,
+      end: item.end,
+      market: item.market,
+      category: item.category
+    }));
+
+    const shortLabels = Array.from(new Set(constituentEvents.map((item) => item.shortLabel).filter(Boolean)));
+    const earliest = sorted[0];
+    const timeMatch = String(earliest.start || '').match(/T(\d{2}):(\d{2})/);
+    const earliestTime = timeMatch ? `${timeMatch[1]}:${timeMatch[2]}` : '00:00';
+    const isEarlyMorning = earliestTime < '09:30';
+    const alertDate = isEarlyMorning ? shiftIsoDate(resonanceDate, -1) : resonanceDate;
+    const start = withChinaTimezone(alertDate, isEarlyMorning ? '20:00' : '09:00');
+    const end = withChinaTimezone(alertDate, isEarlyMorning ? '20:30' : '09:30');
+    const mergedAssets = Array.from(
+      new Set(sorted.flatMap((item) => (Array.isArray(item.assets) ? item.assets : [])))
+    );
+
+    superEvents.push({
+      isSuperVolatility: true,
+      resonanceDate,
+      constituentEvents,
+      market: 'GLOBAL',
+      level: 'critical',
+      levelLabel: LEVEL_META.critical.label,
+      category: 'Risk / Super Volatility Day',
+      title: `🚨 [共振预警] 超级波动日：${shortLabels.join(' + ')}`,
+      start,
+      end,
+      timezone: 'Asia/Shanghai',
+      location: '全球',
+      assets: mergedAssets.length > 0 ? mergedAssets : ['SPY', 'QQQ', 'ES', 'NQ', '美债', '美元指数', '黄金'],
+      timeStatus: 'confirmed',
+      sourceName: '阿文风险提醒日历（共振引擎自动聚合）',
+      sourceUrl: earliest.sourceUrl || '',
+      marketExpectation: `${resonanceDate} 同日叠加 ${sorted.length} 个红级极高风险事件（${shortLabels.join(' + ')}），跨资产流动性与波动率极易共振放大。`,
+      historicalReaction: '多个红级宏观/政策事件同日落盘时，市场常出现多段反转、假突破和跨资产相关性骤升，常规止损容易被连续扫出。',
+      actionPlan: '在首场红级事件爆发前主动降杠杆、清理短线战术仓，避免在共振窗口内裸奔追单；若必须保留底仓，提前核查跨资产对冲与保证金冗余。',
+      reason: `同一北京时间交易日（${resonanceDate}）集中触发 ${sorted.length} 项红级核心事件，叠加效应显著高于单一事件。`,
+      checklist: [
+        '是否已主动降低总杠杆与高贝塔敞口',
+        '是否已清理短线战术仓位并保留核心底仓',
+        '是否避免在共振窗口前后追单或抄底',
+        '是否已检查股/债/汇/黄金跨资产相关性与保证金安全垫'
+      ]
+    });
+  }
+
+  return superEvents;
 }
 
 function dedupeKey(event) {
@@ -477,17 +580,25 @@ function dedupeEvents(events) {
   return Array.from(byKey.values());
 }
 
-function readEvents() {
-  const events = dedupeEvents([
-    ...readJson(dataPath, []),
-    ...readFixedEvents(),
-    ...readJson(usMegacapEarningsPath, []),
-    ...readJson(cffexPositionWatchPath, [])
-  ]);
-  return events
+export function readEvents(options = {}) {
+  const dir = options.dataDir || dataDir;
+  const baseEvents = dedupeEvents([
+    ...readJson(path.join(dir, 'risk-events.json'), []),
+    ...readFixedEvents(dir),
+    ...readJson(path.join(dir, 'us-megacap-earnings.json'), []),
+    ...readJson(path.join(dir, 'cffex-position-watch.json'), [])
+  ])
     .filter((event) => LEVEL_META[event.level])
-    .filter((event) => event.category !== 'Earnings / US Megacap' || SUBSCRIBED_EARNINGS_SYMBOLS.has(event.ticker || event.assets?.[0]))
-    .sort((a, b) => a.start.localeCompare(b.start) || a.market.localeCompare(b.market));
+    .filter((event) => event.category !== 'Earnings / US Megacap' || SUBSCRIBED_EARNINGS_SYMBOLS.has(event.ticker || event.assets?.[0]));
+
+  const superVolatilityEvents = buildSuperVolatilityEvents(baseEvents);
+
+  return [...baseEvents, ...superVolatilityEvents].sort(
+    (a, b) =>
+      String(a.start || '').localeCompare(String(b.start || '')) ||
+      Number(Boolean(b.isSuperVolatility)) - Number(Boolean(a.isSuperVolatility)) ||
+      String(a.market || '').localeCompare(String(b.market || ''))
+  );
 }
 
 function escapeText(value) {
@@ -510,6 +621,12 @@ function stableTimestamp(event) {
 }
 
 function stableUid(event) {
+  if (event.isSuperVolatility) {
+    const seed = ['supervol', event.resonanceDate, event.title].join('|');
+    const digest = crypto.createHash('sha1').update(seed).digest('hex').slice(0, 10);
+    return `risk-supervol-${event.resonanceDate}-${digest}@financial-calendar`;
+  }
+
   const seed = [event.market, event.category, event.sourceName, event.title, event.start.slice(0, 10)].join('|');
   const digest = crypto.createHash('sha1').update(seed).digest('hex').slice(0, 10);
   return `risk-${event.market}-${event.start.slice(0, 10)}-${digest}@financial-calendar`;
@@ -519,7 +636,8 @@ function marketTag(market) {
   return {
     US: '美股',
     CN: 'A股',
-    HK: '港股'
+    HK: '港股',
+    GLOBAL: '全球/跨市场'
   }[market] || market;
 }
 
@@ -529,7 +647,8 @@ function eventEmoji(event, meta) {
   return meta.emoji;
 }
 
-function summary(event) {
+export function summary(event) {
+  if (event.isSuperVolatility) return event.title;
   const meta = LEVEL_META[event.level];
   return `${eventEmoji(event, meta)} [${marketTag(event.market)}] ${event.title}`;
 }
@@ -540,9 +659,16 @@ function eventDateTimeLabel(event) {
   return `${match[1]}-${match[2]}-${match[3]} ${match[4]}:${match[5]} 北京时间`;
 }
 
-function eventDisplayDateTime(event, time) {
-  if (REAL_TIME_DISPLAY_CATEGORIES.has(event.category)) {
-    return time === CALENDAR_DISPLAY_START_TIME ? event.start : event.end;
+export function eventDisplayDateTime(event, time) {
+  const isDateOnly =
+    Boolean(event?.allDay) ||
+    event?.hasSpecificTime === false ||
+    !SPECIFIC_TIME_RE.test(String(event?.start || ''));
+
+  if (!isDateOnly) {
+    if (time === CALENDAR_DISPLAY_START_TIME) return event.start;
+    if (event.end && SPECIFIC_TIME_RE.test(String(event.end))) return event.end;
+    return addMinutesToIso(event.start, 30);
   }
 
   const date = String(event.start).slice(0, 10);
@@ -553,12 +679,14 @@ function marketLabel(market) {
   return {
     US: '美股',
     CN: 'A股/中国市场',
-    HK: '港股'
+    HK: '港股',
+    GLOBAL: '全球/跨市场'
   }[market] || market;
 }
 
 function categoryLabel(category) {
   return {
+    'Risk / Super Volatility Day': '超级波动日共振预警',
     'Earnings / US Megacap': `${US_EARNINGS_WATCHLIST_SIZE} 个重点美股标的财报`,
     'Macro / Fed / FOMC': '美联储议息会议',
     'Macro / Fed Minutes': '美联储会议纪要',
@@ -822,8 +950,41 @@ function buildEarningsDescription(event, meta) {
   ].join('\n');
 }
 
+function buildSuperVolatilityDescription(event, meta) {
+  const timelineLines = (event.constituentEvents || []).map((item) => {
+    const startTime = String(item.start || '').slice(11, 16) || '全天';
+    return `- ⏰ ${startTime} 北京时间｜[${marketTag(item.market)}] ${item.title}`;
+  });
+
+  return [
+    `日历名称：${DEFAULT_CALENDAR_NAME}`,
+    `事件标题：${summary(event)}`,
+    `预警时间：${eventDateTimeLabel(event)}`,
+    `共振目标日期：${event.resonanceDate}`,
+    `风险等级：${event.levelLabel || meta.label}`,
+    `市场：${marketLabel(event.market)}`,
+    `事件类型：${categoryLabel(event.category)}`,
+    `影响资产：${(event.assets || []).join('、')}`,
+    '',
+    '🗓️ 当日红级共振事件时间轴（北京时间）：',
+    ...timelineLines,
+    '',
+    '⚠️ 共振风险原因：',
+    `- ${event.reason}`,
+    `- ${event.marketExpectation}`,
+    `- 🧭 历史反应：${event.historicalReaction}`,
+    '',
+    '🛡️ 强制风控操作建议：',
+    `- ${event.actionPlan}`,
+    '',
+    '✅ 强制风控检查清单：',
+    ...(event.checklist || []).map((item) => `- 🔎 ${item}`)
+  ].join('\n');
+}
+
 function buildDescription(event) {
   const meta = LEVEL_META[event.level];
+  if (event.isSuperVolatility) return buildSuperVolatilityDescription(event, meta);
   if (event.category === 'Earnings / US Megacap') return buildEarningsDescription(event, meta);
   if (event.category === 'Derivatives / CFFEX Position Watch' && event.cffexPositionAnalysis) {
     const analysis = event.cffexPositionAnalysis;
@@ -867,6 +1028,7 @@ function buildDescription(event) {
     '📌 当前真实数据与市场含义：',
     `- 🎯 市场预期：${event.marketExpectation}`,
     `- ⚠️ 风险原因：${event.reason}`,
+    ...(event.note ? [`- 📝 补充说明：${event.note}`] : []),
     '',
     '🌐 影响范围：',
     `- 🎯 主要影响资产：${event.assets.join('、')}`,
@@ -883,17 +1045,25 @@ function buildDescription(event) {
   ].join('\n');
 }
 
-function renderAlarm(event, trigger) {
+function alarmDescriptionForTrigger(event, trigger) {
+  const title = summary(event);
+  if (trigger === '-PT12H') return `【会前决策预警｜提前12小时】${title}`;
+  if (trigger === '-PT30M') return `【临门提醒｜提前30分钟】${title}`;
+  if (trigger === 'PT0S') return `【即时提醒】${title}`;
+  return `【提前提醒】${title}`;
+}
+
+export function renderAlarm(event, trigger) {
   return [
     'BEGIN:VALARM',
     `TRIGGER;RELATED=START:${trigger}`,
     'ACTION:DISPLAY',
-    `DESCRIPTION:${escapeText(summary(event))}`,
+    `DESCRIPTION:${escapeText(alarmDescriptionForTrigger(event, trigger))}`,
     'END:VALARM'
   ].join('\r\n');
 }
 
-function alarmTriggersForEvent(event, meta) {
+export function alarmTriggersForEvent(event, meta = LEVEL_META[event?.level]) {
   if (
     event.category === 'Derivatives / CFFEX Position Watch' ||
     event.category === 'Derivatives / CFFEX Follow-up Review'
@@ -901,17 +1071,19 @@ function alarmTriggersForEvent(event, meta) {
     return ['PT0S'];
   }
 
-  return meta.alarmTriggers;
+  return meta?.alarmTriggers || [];
 }
 
-function renderEvent(event) {
+export function renderEvent(event) {
   const meta = LEVEL_META[event.level];
   const displayStart = eventDisplayDateTime(event, CALENDAR_DISPLAY_START_TIME);
   const displayEnd = eventDisplayDateTime(event, CALENDAR_DISPLAY_END_TIME);
+  const timestamp = stableTimestamp(event);
   return [
     'BEGIN:VEVENT',
     `UID:${stableUid(event)}`,
-    `DTSTAMP:${stableTimestamp(event)}`,
+    `DTSTAMP:${timestamp}`,
+    `LAST-MODIFIED:${timestamp}`,
     `DTSTART;TZID=Asia/Shanghai:${formatDateTime(displayStart)}`,
     `DTEND;TZID=Asia/Shanghai:${formatDateTime(displayEnd)}`,
     `LOCATION:${escapeText(event.location)}`,
@@ -926,7 +1098,7 @@ function renderEvent(event) {
   ].join('\r\n');
 }
 
-function renderCalendar(calendar, events) {
+export function renderCalendar(calendar, events) {
   return [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
@@ -951,20 +1123,28 @@ function renderCalendar(calendar, events) {
   ].join('\r\n');
 }
 
-function main() {
-  const events = readEvents();
-  fs.mkdirSync(outputDir, { recursive: true });
-  fs.rmSync(path.join(outputDir, 'CN_HIGH.ics'), { force: true });
-  fs.rmSync(path.join(outputDir, 'HK_HIGH.ics'), { force: true });
-  fs.rmSync(path.join(outputDir, 'US_HIGH.ics'), { force: true });
+export function generateCalendars(options = {}) {
+  const targetOutputDir = options.outputDir || outputDir;
+  const events = readEvents(options);
+  fs.mkdirSync(targetOutputDir, { recursive: true });
+  fs.rmSync(path.join(targetOutputDir, 'CN_HIGH.ics'), { force: true });
+  fs.rmSync(path.join(targetOutputDir, 'HK_HIGH.ics'), { force: true });
+  fs.rmSync(path.join(targetOutputDir, 'US_HIGH.ics'), { force: true });
 
+  const results = [];
   for (const calendar of CALENDARS) {
     const selected = events.filter(calendar.filter);
     const output = renderCalendar(calendar, selected);
-    const outputPath = path.join(outputDir, calendar.file);
+    const outputPath = path.join(targetOutputDir, calendar.file);
     fs.writeFileSync(outputPath, output, 'utf8');
     console.log(`${calendar.file}: ${selected.length} events`);
+    results.push({ file: calendar.file, count: selected.length, outputPath });
   }
+  return results;
+}
+
+export function main() {
+  return generateCalendars();
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
